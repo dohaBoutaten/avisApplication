@@ -1,1 +1,2 @@
 kafka-python==3.0.13
+minio==7.2.20
