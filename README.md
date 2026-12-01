@@ -65,11 +65,15 @@ avisApplication/
 │       └── googleplaystore_user_reviews.csv
 ├── ingestion/
 │   └── producer.py
+├── datalake/
+│   ├── kafka_to_bronze.py
+│   ├── bronze_to_silver_hudi.py
+│   └── silver_to_gold_hudi.py
+├── jars/
 ├── docker-compose.yml
 ├── requirements.txt
 ├── .gitignore
 └── README.md
-```
 
 ## 8. Lancement de l'ingestion Kafka
 
@@ -79,7 +83,7 @@ avisApplication/
 - Python
 - Les dépendances du fichier `requirements.txt`
 
-### 1. Démarrer Kafka
+### 1. Démarrer Kafka et MinIO
 
 ```bash
 docker compose up -d
@@ -105,6 +109,47 @@ python ingestion/producer.py
 
 Le producteur lit le fichier CSV et envoie les avis vers le topic Kafka `avis_apps`.
 
-## 9. Filière
+## 9. Lancement du Data Lake et du Lakehouse Hudi
+
+### Accès MinIO
+
+- Console : `http://localhost:9001`
+- Identifiants : `admin` / `password123`
+- Bucket : `datalake`
+
+### 1. Ingestion vers la couche Bronze
+
+```bash
+python datalake/kafka_to_bronze.py
+```
+
+Le script lit les messages du topic `avis_apps` et stocke les données brutes dans `s3a://datalake/bronze/avis_apps/`.
+
+### 2. Télécharger les JARs Spark locaux (Hudi et S3A)
+
+```powershell
+mkdir jars -Force
+curl.exe -L -C - --retry 5 -o jars/hudi-spark3.5-bundle_2.12-0.15.0.jar [https://repo1.maven.org/maven2/org/apache/hudi/hudi-spark3.5-bundle_2.12/0.15.0/hudi-spark3.5-bundle_2.12-0.15.0.jar](https://repo1.maven.org/maven2/org/apache/hudi/hudi-spark3.5-bundle_2.12/0.15.0/hudi-spark3.5-bundle_2.12-0.15.0.jar)
+curl.exe -L -C - --retry 5 -o jars/hadoop-aws-3.3.4.jar [https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar](https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar)
+curl.exe -L -C - --retry 5 -o jars/aws-java-sdk-bundle-1.12.262.jar [https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar](https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar)
+```
+
+### 3. Générer la couche Silver (Apache Hudi)
+
+```powershell
+docker run --rm --network avisapplication_default -v "${PWD}:/app" -w /app local-pyspark:3.5.1 spark-submit --jars /app/jars/hudi-spark3.5-bundle_2.12-0.15.0.jar,/app/jars/hadoop-aws-3.3.4.jar,/app/jars/aws-java-sdk-bundle-1.12.262.jar datalake/bronze_to_silver_hudi.py
+```
+
+Le script nettoie et déduplique les avis puis crée la table transactionnelle Hudi dans `s3a://datalake/silver/avis_apps_hudi`.
+
+### 4. Générer la couche Gold (Apache Hudi)
+
+```powershell
+docker run --rm --network avisapplication_default -v "${PWD}:/app" -w /app local-pyspark:3.5.1 spark-submit --jars /app/jars/hudi-spark3.5-bundle_2.12-0.15.0.jar,/app/jars/hadoop-aws-3.3.4.jar,/app/jars/aws-java-sdk-bundle-1.12.262.jar datalake/silver_to_gold_hudi.py
+```
+
+Le script produit les tables agrégées (moyennes et KPI) dans `s3a://datalake/gold/`.
+
+## 10. Filière
 
 Ingénierie Logicielle (IL) — Sujet IL-12.
