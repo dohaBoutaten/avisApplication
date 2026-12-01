@@ -19,7 +19,7 @@ services:
       KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
 
   minio:
-    image: cgr.dev/chainguard/minio:latest
+    image: chainguard/minio:latest
     pull_policy: never
     container_name: avis-minio
     ports:
