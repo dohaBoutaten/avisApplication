@@ -46,7 +46,7 @@ L'orchestration des traitements est assurée par Apache Airflow et le déploieme
 
 Dataset : Google Play Store Apps — Kaggle.
 
-Lien : https://www.kaggle.com/datasets/lava18/google-play-store-apps
+Lien : [https://www.kaggle.com/datasets/lava18/google-play-store-apps](https://www.kaggle.com/datasets/lava18/google-play-store-apps)
 
 Fichier utilisé : `googleplaystore_user_reviews.csv`.
 
@@ -74,6 +74,7 @@ avisApplication/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+```
 
 ## 8. Lancement de l'ingestion Kafka
 
@@ -129,9 +130,9 @@ Le script lit les messages du topic `avis_apps` et stocke les données brutes da
 
 ```powershell
 mkdir jars -Force
-curl.exe -L -C - --retry 5 -o jars/hudi-spark3.5-bundle_2.12-0.15.0.jar [https://repo1.maven.org/maven2/org/apache/hudi/hudi-spark3.5-bundle_2.12/0.15.0/hudi-spark3.5-bundle_2.12-0.15.0.jar](https://repo1.maven.org/maven2/org/apache/hudi/hudi-spark3.5-bundle_2.12/0.15.0/hudi-spark3.5-bundle_2.12-0.15.0.jar)
-curl.exe -L -C - --retry 5 -o jars/hadoop-aws-3.3.4.jar [https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar](https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar)
-curl.exe -L -C - --retry 5 -o jars/aws-java-sdk-bundle-1.12.262.jar [https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar](https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar)
+curl.exe -L -C - --retry 5 -o jars/hudi-spark3.5-bundle_2.12-0.15.0.jar https://repo1.maven.org/maven2/org/apache/hudi/hudi-spark3.5-bundle_2.12/0.15.0/hudi-spark3.5-bundle_2.12-0.15.0.jar
+curl.exe -L -C - --retry 5 -o jars/hadoop-aws-3.3.4.jar https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar
+curl.exe -L -C - --retry 5 -o jars/aws-java-sdk-bundle-1.12.262.jar https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar
 ```
 
 ### 3. Générer la couche Silver (Apache Hudi)
