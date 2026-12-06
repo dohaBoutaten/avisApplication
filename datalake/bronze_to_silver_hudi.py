@@ -1,4 +1,4 @@
-﻿from pyspark.sql import SparkSession
+from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 from pyspark.sql.types import DoubleType
 
@@ -77,8 +77,10 @@ def main():
                 F.concat_ws(
                     "||",
                     F.col("app_name"),
-                    F.col("_kafka_partition").cast("string"),
-                    F.col("_kafka_offset").cast("string"),
+                    F.col("review_text"),
+                    F.col("sentiment"),
+                    F.coalesce(F.col("sentiment_polarity").cast("string"), F.lit("")),
+                    F.coalesce(F.col("sentiment_subjectivity").cast("string"), F.lit("")),
                 ),
                 256,
             ),

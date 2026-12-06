@@ -1,0 +1,28 @@
+[2026-12-06T00:00:09.222+0000] {processor.py:186} INFO - Started process (PID=1392) to work on /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:00:09.226+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_08_topics_lda.py for tasks to queue
+[2026-12-06T00:00:09.235+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:09.234+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:00:09.285+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_08_topics_lda' retrieved from /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:00:09.347+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:09.347+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:00:09.394+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:09.393+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_08_topics_lda to None, run_after=None
+[2026-12-06T00:00:09.456+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_08_topics_lda.py took 0.255 seconds
+[2026-12-06T00:00:39.782+0000] {processor.py:186} INFO - Started process (PID=1404) to work on /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:00:39.786+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_08_topics_lda.py for tasks to queue
+[2026-12-06T00:00:39.790+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:39.789+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:00:39.824+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_08_topics_lda' retrieved from /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:00:39.866+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:39.865+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:00:39.921+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:39.920+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_08_topics_lda to None, run_after=None
+[2026-12-06T00:00:40.028+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_08_topics_lda.py took 0.257 seconds
+[2026-12-06T00:01:10.909+0000] {processor.py:186} INFO - Started process (PID=1416) to work on /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:01:10.914+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_08_topics_lda.py for tasks to queue
+[2026-12-06T00:01:10.919+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:10.918+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:01:10.976+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_08_topics_lda' retrieved from /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:01:11.025+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:11.024+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:01:11.071+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:11.069+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_08_topics_lda to None, run_after=None
+[2026-12-06T00:01:11.261+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_08_topics_lda.py took 0.372 seconds
+[2026-12-06T00:01:41.661+0000] {processor.py:186} INFO - Started process (PID=1428) to work on /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:01:41.665+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_08_topics_lda.py for tasks to queue
+[2026-12-06T00:01:41.670+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:41.669+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:01:41.710+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_08_topics_lda' retrieved from /opt/airflow/dags/avis_apps_08_topics_lda.py
+[2026-12-06T00:01:41.758+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:41.757+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:01:41.801+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:41.800+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_08_topics_lda to None, run_after=None
+[2026-12-06T00:01:41.869+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_08_topics_lda.py took 0.227 seconds

@@ -1,0 +1,85 @@
+[2026-12-05T23:31:42.181+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-05T23:31:42.192+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: avis_apps_11_export_dashboard.executer_traitement manual__2026-12-05T23:22:32.174833+00:00__avis_apps_11_export_dashboard [queued]>
+[2026-12-05T23:31:42.200+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: avis_apps_11_export_dashboard.executer_traitement manual__2026-12-05T23:22:32.174833+00:00__avis_apps_11_export_dashboard [queued]>
+[2026-12-05T23:31:42.201+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-05T23:31:42.219+0000] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): executer_traitement> on 2026-12-05 23:31:38.905858+00:00
+[2026-12-05T23:31:42.224+0000] {standard_task_runner.py:72} INFO - Started process 711 to run task
+[2026-12-05T23:31:42.227+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'avis_apps_11_export_dashboard', 'executer_traitement', 'manual__2026-12-05T23:22:32.174833+00:00__avis_apps_11_export_dashboard', '--job-id', '34', '--raw', '--subdir', 'DAGS_FOLDER/avis_apps_11_export_dashboard.py', '--cfg-path', '/tmp/tmp6a1j2apg']
+[2026-12-05T23:31:42.231+0000] {standard_task_runner.py:105} INFO - Job 34: Subtask executer_traitement
+[2026-12-05T23:31:42.271+0000] {task_command.py:467} INFO - Running <TaskInstance: avis_apps_11_export_dashboard.executer_traitement manual__2026-12-05T23:22:32.174833+00:00__avis_apps_11_export_dashboard [running]> on host 88b6fcc5b35d
+[2026-12-05T23:31:42.343+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='IL-12' AIRFLOW_CTX_DAG_ID='avis_apps_11_export_dashboard' AIRFLOW_CTX_TASK_ID='executer_traitement' AIRFLOW_CTX_EXECUTION_DATE='2026-12-05T23:31:38.905858+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-05T23:22:32.174833+00:00__avis_apps_11_export_dashboard'
+[2026-12-05T23:31:42.345+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-05T23:31:42.362+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-12-05T23:31:42.364+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'docker exec avis-spark bash -lc "spark-submit --jars /app/jars/hudi-spark3.5-bundle_2.12-0.15.0.jar,/app/jars/hadoop-aws-3.3.4.jar,/app/jars/aws-java-sdk-bundle-1.12.262.jar /app/dashboard/export_dashboard_data.py"']
+[2026-12-05T23:31:42.373+0000] {subprocess.py:99} INFO - Output:
+[2026-12-05T23:31:44.105+0000] {subprocess.py:106} INFO - 26/12/05 23:31:44 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-12-05T23:31:45.585+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SparkContext: Running Spark version 3.5.1
+[2026-12-05T23:31:45.586+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+[2026-12-05T23:31:45.588+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SparkContext: Java version 17.0.21.1
+[2026-12-05T23:31:45.618+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO ResourceUtils: ==============================================================
+[2026-12-05T23:31:45.620+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO ResourceUtils: No custom resources configured for spark.driver.
+[2026-12-05T23:31:45.621+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO ResourceUtils: ==============================================================
+[2026-12-05T23:31:45.622+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SparkContext: Submitted application: AvisApps-Dashboard-Export
+[2026-12-05T23:31:45.647+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+[2026-12-05T23:31:45.656+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO ResourceProfile: Limiting resource is cpu
+[2026-12-05T23:31:45.657+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO ResourceProfileManager: Added ResourceProfile id: 0
+[2026-12-05T23:31:45.706+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SecurityManager: Changing view acls to: root
+[2026-12-05T23:31:45.708+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SecurityManager: Changing modify acls to: root
+[2026-12-05T23:31:45.709+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SecurityManager: Changing view acls groups to:
+[2026-12-05T23:31:45.711+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SecurityManager: Changing modify acls groups to:
+[2026-12-05T23:31:45.712+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+[2026-12-05T23:31:45.905+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO Utils: Successfully started service 'sparkDriver' on port 39565.
+[2026-12-05T23:31:45.934+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SparkEnv: Registering MapOutputTracker
+[2026-12-05T23:31:45.966+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SparkEnv: Registering BlockManagerMaster
+[2026-12-05T23:31:45.981+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+[2026-12-05T23:31:45.983+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+[2026-12-05T23:31:45.987+0000] {subprocess.py:106} INFO - 26/12/05 23:31:45 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+[2026-12-05T23:31:46.009+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-e398157f-3613-4c96-bd5a-4022c0ff8f68
+[2026-12-05T23:31:46.027+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+[2026-12-05T23:31:46.044+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO SparkEnv: Registering OutputCommitCoordinator
+[2026-12-05T23:31:46.159+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+[2026-12-05T23:31:46.227+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+[2026-12-05T23:31:46.267+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO SparkContext: Added JAR file:///app/jars/hudi-spark3.5-bundle_2.12-0.15.0.jar at spark://e605354c25bc:39565/jars/hudi-spark3.5-bundle_2.12-0.15.0.jar with timestamp 1796513505575
+[2026-12-05T23:31:46.268+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO SparkContext: Added JAR file:///app/jars/hadoop-aws-3.3.4.jar at spark://e605354c25bc:39565/jars/hadoop-aws-3.3.4.jar with timestamp 1796513505575
+[2026-12-05T23:31:46.270+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO SparkContext: Added JAR file:///app/jars/aws-java-sdk-bundle-1.12.262.jar at spark://e605354c25bc:39565/jars/aws-java-sdk-bundle-1.12.262.jar with timestamp 1796513505575
+[2026-12-05T23:31:46.345+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Executor: Starting executor ID driver on host e605354c25bc
+[2026-12-05T23:31:46.346+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Executor: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+[2026-12-05T23:31:46.351+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Executor: Java version 17.0.21.1
+[2026-12-05T23:31:46.354+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+[2026-12-05T23:31:46.356+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@27db8596 for default.
+[2026-12-05T23:31:46.382+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Executor: Fetching spark://e605354c25bc:39565/jars/hadoop-aws-3.3.4.jar with timestamp 1796513505575
+[2026-12-05T23:31:46.454+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO TransportClientFactory: Successfully created connection to e605354c25bc/172.18.0.4:39565 after 42 ms (0 ms spent in bootstraps)
+[2026-12-05T23:31:46.462+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Utils: Fetching spark://e605354c25bc:39565/jars/hadoop-aws-3.3.4.jar to /tmp/spark-51d50ee3-1544-43c6-a12c-68ec141a5d42/userFiles-f892c971-5d4e-49b4-a350-33535fdbc313/fetchFileTemp3733308854849924922.tmp
+[2026-12-05T23:31:46.504+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Executor: Adding file:/tmp/spark-51d50ee3-1544-43c6-a12c-68ec141a5d42/userFiles-f892c971-5d4e-49b4-a350-33535fdbc313/hadoop-aws-3.3.4.jar to class loader default
+[2026-12-05T23:31:46.505+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Executor: Fetching spark://e605354c25bc:39565/jars/hudi-spark3.5-bundle_2.12-0.15.0.jar with timestamp 1796513505575
+[2026-12-05T23:31:46.507+0000] {subprocess.py:106} INFO - 26/12/05 23:31:46 INFO Utils: Fetching spark://e605354c25bc:39565/jars/hudi-spark3.5-bundle_2.12-0.15.0.jar to /tmp/spark-51d50ee3-1544-43c6-a12c-68ec141a5d42/userFiles-f892c971-5d4e-49b4-a350-33535fdbc313/fetchFileTemp3928735613066118725.tmp
+[2026-12-05T23:31:47.600+0000] {subprocess.py:106} INFO - 26/12/05 23:31:47 INFO Executor: Adding file:/tmp/spark-51d50ee3-1544-43c6-a12c-68ec141a5d42/userFiles-f892c971-5d4e-49b4-a350-33535fdbc313/hudi-spark3.5-bundle_2.12-0.15.0.jar to class loader default
+[2026-12-05T23:31:47.601+0000] {subprocess.py:106} INFO - 26/12/05 23:31:47 INFO Executor: Fetching spark://e605354c25bc:39565/jars/aws-java-sdk-bundle-1.12.262.jar with timestamp 1796513505575
+[2026-12-05T23:31:47.602+0000] {subprocess.py:106} INFO - 26/12/05 23:31:47 INFO Utils: Fetching spark://e605354c25bc:39565/jars/aws-java-sdk-bundle-1.12.262.jar to /tmp/spark-51d50ee3-1544-43c6-a12c-68ec141a5d42/userFiles-f892c971-5d4e-49b4-a350-33535fdbc313/fetchFileTemp8488063710487329961.tmp
+[2026-12-05T23:31:50.006+0000] {subprocess.py:106} INFO - 26/12/05 23:31:50 INFO Executor: Adding file:/tmp/spark-51d50ee3-1544-43c6-a12c-68ec141a5d42/userFiles-f892c971-5d4e-49b4-a350-33535fdbc313/aws-java-sdk-bundle-1.12.262.jar to class loader default
+[2026-12-05T23:31:50.017+0000] {subprocess.py:106} INFO - 26/12/05 23:31:50 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42933.
+[2026-12-05T23:31:50.018+0000] {subprocess.py:106} INFO - 26/12/05 23:31:50 INFO NettyBlockTransferService: Server created on e605354c25bc:42933
+[2026-12-05T23:31:50.019+0000] {subprocess.py:106} INFO - 26/12/05 23:31:50 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+[2026-12-05T23:31:50.025+0000] {subprocess.py:106} INFO - 26/12/05 23:31:50 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, e605354c25bc, 42933, None)
+[2026-12-05T23:31:50.029+0000] {subprocess.py:106} INFO - 26/12/05 23:31:50 INFO BlockManagerMasterEndpoint: Registering block manager e605354c25bc:42933 with 434.4 MiB RAM, BlockManagerId(driver, e605354c25bc, 42933, None)
+[2026-12-05T23:31:50.031+0000] {subprocess.py:106} INFO - 26/12/05 23:31:50 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, e605354c25bc, 42933, None)
+[2026-12-05T23:31:50.032+0000] {subprocess.py:106} INFO - 26/12/05 23:31:50 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, e605354c25bc, 42933, None)
+[2026-12-05T23:31:50.528+0000] {subprocess.py:106} INFO - Export de sentiment_by_app depuis s3a://datalake/gold/avis_par_app_et_sentiment
+[2026-12-05T23:31:51.480+0000] {subprocess.py:106} INFO - 26/12/05 23:31:51 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+[2026-12-05T23:31:52.254+0000] {subprocess.py:106} INFO - 26/12/05 23:31:52 WARN DFSPropertiesConfiguration: Cannot find HUDI_CONF_DIR, please set it as the dir of hudi-defaults.conf
+[2026-12-05T23:31:52.268+0000] {subprocess.py:106} INFO - 26/12/05 23:31:52 WARN DFSPropertiesConfiguration: Properties file file:/etc/hudi/conf/hudi-defaults.conf not found. Ignoring to load props file
+[2026-12-05T23:31:59.299+0000] {subprocess.py:106} INFO - 2376 lignes exportées vers /app/dashboard/data/sentiment_by_app
+[2026-12-05T23:31:59.302+0000] {subprocess.py:106} INFO - Export de app_summary depuis s3a://datalake/gold/synthese_par_application
+[2026-12-05T23:32:00.880+0000] {subprocess.py:106} INFO - 865 lignes exportées vers /app/dashboard/data/app_summary
+[2026-12-05T23:32:00.883+0000] {subprocess.py:106} INFO - Export de sentiment_global depuis s3a://datalake/gold/moyennes_par_type_avis
+[2026-12-05T23:32:02.323+0000] {subprocess.py:106} INFO - 3 lignes exportées vers /app/dashboard/data/sentiment_global
+[2026-12-05T23:32:02.325+0000] {subprocess.py:106} INFO - Export de classification depuis s3a://datalake/gold/classification_results_hudi
+[2026-12-05T23:32:04.114+0000] {subprocess.py:106} INFO - 6823 lignes exportées vers /app/dashboard/data/classification
+[2026-12-05T23:32:04.116+0000] {subprocess.py:106} INFO - Export de lda_topics depuis s3a://datalake/gold/lda_topics_hudi
+[2026-12-05T23:32:05.180+0000] {subprocess.py:106} INFO - 30 lignes exportées vers /app/dashboard/data/lda_topics
+[2026-12-05T23:32:05.945+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-12-05T23:32:05.967+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-05T23:32:05.969+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=avis_apps_11_export_dashboard, task_id=executer_traitement, run_id=manual__2026-12-05T23:22:32.174833+00:00__avis_apps_11_export_dashboard, execution_date=20261205T233138, start_date=20261205T233142, end_date=20261205T233205
+[2026-12-05T23:32:06.038+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-05T23:32:06.050+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-05T23:32:06.052+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

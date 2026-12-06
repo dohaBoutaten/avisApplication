@@ -7,20 +7,20 @@ services:
     environment:
       KAFKA_NODE_ID: 1
       KAFKA_PROCESS_ROLES: broker,controller
-      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
-      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
+      KAFKA_LISTENERS: INTERNAL://:29092,EXTERNAL://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:29092,EXTERNAL://localhost:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT
       KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
-      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
       KAFKA_CONTROLLER_QUORUM_VOTERS: 1@localhost:9093
-      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
       KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+    restart: unless-stopped
 
   minio:
-    image: chainguard/minio:latest
-    pull_policy: never
+    image: pgsty/silo:latest
     container_name: avis-minio
     ports:
       - "9000:9000"
@@ -33,6 +33,60 @@ services:
       - minio_data:/data
     restart: unless-stopped
 
+  spark:
+    image: local-pyspark:3.5.1
+    container_name: avis-spark
+    ports:
+      - "4040:4040"
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: ["bash", "-lc", "tail -f /dev/null"]
+    depends_on:
+      - minio
+    restart: unless-stopped
+
+  airflow:
+    build:
+      context: ./airflow
+      dockerfile: Dockerfile
+    image: avis-airflow:2.10.5
+    container_name: avis-airflow
+    user: "0:0"
+    ports:
+      - "8082:8080"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: UTC
+      AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "false"
+    command: standalone
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+      - .:/opt/project
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      - kafka
+      - minio
+      - spark
+    restart: unless-stopped
+
+  streamlit:
+    build:
+      context: ./dashboard
+      dockerfile: Dockerfile
+    image: avis-dashboard:latest
+    container_name: avis-streamlit
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./dashboard/data:/app/data
+    depends_on:
+      - minio
+    restart: unless-stopped
 
 volumes:
   kafka_data:

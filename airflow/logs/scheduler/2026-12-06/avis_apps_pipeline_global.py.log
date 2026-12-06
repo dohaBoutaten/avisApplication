@@ -1,0 +1,28 @@
+[2026-12-06T00:00:12.073+0000] {processor.py:186} INFO - Started process (PID=1394) to work on /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:00:12.077+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_pipeline_global.py for tasks to queue
+[2026-12-06T00:00:12.083+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:12.082+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:00:12.148+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_pipeline_global' retrieved from /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:00:12.245+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:12.244+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:00:12.290+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:12.290+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_pipeline_global to None, run_after=None
+[2026-12-06T00:00:12.420+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_pipeline_global.py took 0.367 seconds
+[2026-12-06T00:00:42.728+0000] {processor.py:186} INFO - Started process (PID=1406) to work on /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:00:42.733+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_pipeline_global.py for tasks to queue
+[2026-12-06T00:00:42.738+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:42.737+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:00:42.790+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_pipeline_global' retrieved from /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:00:42.861+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:42.861+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:00:42.904+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:42.903+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_pipeline_global to None, run_after=None
+[2026-12-06T00:00:42.967+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_pipeline_global.py took 0.258 seconds
+[2026-12-06T00:01:14.981+0000] {processor.py:186} INFO - Started process (PID=1418) to work on /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:01:14.990+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_pipeline_global.py for tasks to queue
+[2026-12-06T00:01:15.000+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:14.998+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:01:15.103+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_pipeline_global' retrieved from /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:01:15.245+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:15.244+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:01:15.318+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:15.316+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_pipeline_global to None, run_after=None
+[2026-12-06T00:01:15.426+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_pipeline_global.py took 0.477 seconds
+[2026-12-06T00:01:46.294+0000] {processor.py:186} INFO - Started process (PID=1430) to work on /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:01:46.302+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_pipeline_global.py for tasks to queue
+[2026-12-06T00:01:46.311+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:46.309+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:01:46.403+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_pipeline_global' retrieved from /opt/airflow/dags/avis_apps_pipeline_global.py
+[2026-12-06T00:01:46.521+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:46.520+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:01:46.593+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:46.592+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_pipeline_global to None, run_after=None
+[2026-12-06T00:01:46.717+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_pipeline_global.py took 0.458 seconds
