@@ -65,7 +65,7 @@ def main():
         "hoodie.upsert.shuffle.parallelism": "4",
         "hoodie.insert.shuffle.parallelism": "4",
     }
-    df_gold_by_type.write.format("hudi").options(**hudi_opts_by_type).mode("overwrite").save(GOLD_BY_TYPE_PATH)
+    df_gold_by_type.write.format("hudi").options(**hudi_opts_by_type).mode("append").save(GOLD_BY_TYPE_PATH)
 
     # 2. GOLD : Moyennes et KPI globaux par Application et Version
     df_gold_by_app = (
@@ -93,7 +93,7 @@ def main():
         "hoodie.upsert.shuffle.parallelism": "4",
         "hoodie.insert.shuffle.parallelism": "4",
     }
-    df_gold_by_app.write.format("hudi").options(**hudi_opts_by_app).mode("overwrite").save(GOLD_BY_APP_PATH)
+    df_gold_by_app.write.format("hudi").options(**hudi_opts_by_app).mode("append").save(GOLD_BY_APP_PATH)
 
     # 3. GOLD : Moyennes globales par Type d'avis (Sentiment)
     df_gold_sentiment = (
@@ -117,7 +117,7 @@ def main():
         "hoodie.upsert.shuffle.parallelism": "2",
         "hoodie.insert.shuffle.parallelism": "2",
     }
-    df_gold_sentiment.write.format("hudi").options(**hudi_opts_sentiment).mode("overwrite").save(GOLD_GLOBAL_SENTIMENT_PATH)
+    df_gold_sentiment.write.format("hudi").options(**hudi_opts_sentiment).mode("append").save(GOLD_GLOBAL_SENTIMENT_PATH)
 
     print("\n--- Moyennes globales par type d'avis ---")
     spark.read.format("hudi").load(GOLD_GLOBAL_SENTIMENT_PATH).select(
