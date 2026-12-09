@@ -1,20 +1,21 @@
 ﻿import io
 import json
+import os
 from datetime import datetime, timezone
 from kafka import KafkaConsumer
 from minio import Minio
 
-KAFKA_SERVER = "localhost:9092"
-KAFKA_TOPIC = "avis_apps"
+KAFKA_SERVER = os.getenv("KAFKA_SERVER", "localhost:9092")
+KAFKA_TOPIC = os.getenv("KAFKA_TOPIC", "avis_apps")
 
-MINIO_ENDPOINT = "localhost:9000"
-MINIO_ACCESS_KEY = "admin"
-MINIO_SECRET_KEY = "password123"
+MINIO_ENDPOINT = os.getenv("MINIO_ENDPOINT", "localhost:9000")
+MINIO_ACCESS_KEY = os.getenv("MINIO_ACCESS_KEY", "admin")
+MINIO_SECRET_KEY = os.getenv("MINIO_SECRET_KEY", "password123")
 BUCKET_NAME = "datalake"
 
 
 def main():
-    print("Connexion au topic Kafka :", KAFKA_TOPIC)
+    print(f"Connexion au topic Kafka : {KAFKA_TOPIC} ({KAFKA_SERVER})")
     consumer = KafkaConsumer(
         KAFKA_TOPIC,
         bootstrap_servers=KAFKA_SERVER,
