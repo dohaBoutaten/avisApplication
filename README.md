@@ -49,7 +49,7 @@ L'environnement est déployé avec Docker Compose.
 
 Dataset : Google Play Store Apps — Kaggle.
 
-Lien : https://www.kaggle.com/datasets/lava18/google-play-store-apps
+Lien : [https://www.kaggle.com/datasets/lava18/google-play-store-apps](https://www.kaggle.com/datasets/lava18/google-play-store-apps)
 
 Fichier utilisé : `googleplaystore_user_reviews.csv`.
 
@@ -571,3 +571,4 @@ Les résultats sont disponibles dans les tables Gold du Data Lake et peuvent ser
 
 **Projet IL-12 — Analyse des avis sur les applications mobiles.**
 
+Ingénierie Logicielle (IL) — Sujet IL-12.
