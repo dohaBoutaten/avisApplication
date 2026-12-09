@@ -1,0 +1,86 @@
+[2026-12-05T22:55:48.343+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-05T22:55:48.383+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: avis_apps_01_ingestion_kafka.executer_traitement manual__2026-12-05T22:55:37+00:00__avis_apps_01_ingestion_kafka [queued]>
+[2026-12-05T22:55:48.411+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: avis_apps_01_ingestion_kafka.executer_traitement manual__2026-12-05T22:55:37+00:00__avis_apps_01_ingestion_kafka [queued]>
+[2026-12-05T22:55:48.415+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-05T22:55:48.480+0000] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): executer_traitement> on 2026-12-05 22:55:43.181250+00:00
+[2026-12-05T22:55:48.497+0000] {standard_task_runner.py:72} INFO - Started process 209 to run task
+[2026-12-05T22:55:48.504+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'avis_apps_01_ingestion_kafka', 'executer_traitement', 'manual__2026-12-05T22:55:37+00:00__avis_apps_01_ingestion_kafka', '--job-id', '19', '--raw', '--subdir', 'DAGS_FOLDER/avis_apps_01_ingestion_kafka.py', '--cfg-path', '/tmp/tmpmni775uy']
+[2026-12-05T22:55:48.513+0000] {standard_task_runner.py:105} INFO - Job 19: Subtask executer_traitement
+[2026-12-05T22:55:48.621+0000] {task_command.py:467} INFO - Running <TaskInstance: avis_apps_01_ingestion_kafka.executer_traitement manual__2026-12-05T22:55:37+00:00__avis_apps_01_ingestion_kafka [running]> on host 7468c70bd7ec
+[2026-12-05T22:55:48.796+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='IL-12' AIRFLOW_CTX_DAG_ID='avis_apps_01_ingestion_kafka' AIRFLOW_CTX_TASK_ID='executer_traitement' AIRFLOW_CTX_EXECUTION_DATE='2026-12-05T22:55:43.181250+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-05T22:55:37+00:00__avis_apps_01_ingestion_kafka'
+[2026-12-05T22:55:48.800+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-05T22:55:48.869+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-12-05T22:55:48.876+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/project && KAFKA_SERVER=kafka:29092 KAFKA_TOPIC=avis_apps MINIO_ENDPOINT=minio:9000 MINIO_ACCESS_KEY=admin MINIO_SECRET_KEY=password123 python /opt/project/ingestion/producer.py']
+[2026-12-05T22:55:48.901+0000] {subprocess.py:99} INFO - Output:
+[2026-12-05T22:56:09.541+0000] {subprocess.py:106} INFO - 1000 avis envoyés
+[2026-12-05T22:56:09.543+0000] {subprocess.py:106} INFO - 2000 avis envoyés
+[2026-12-05T22:56:09.545+0000] {subprocess.py:106} INFO - 3000 avis envoyés
+[2026-12-05T22:56:09.547+0000] {subprocess.py:106} INFO - 4000 avis envoyés
+[2026-12-05T22:56:09.549+0000] {subprocess.py:106} INFO - 5000 avis envoyés
+[2026-12-05T22:56:09.551+0000] {subprocess.py:106} INFO - 6000 avis envoyés
+[2026-12-05T22:56:09.552+0000] {subprocess.py:106} INFO - 7000 avis envoyés
+[2026-12-05T22:56:09.554+0000] {subprocess.py:106} INFO - 8000 avis envoyés
+[2026-12-05T22:56:09.556+0000] {subprocess.py:106} INFO - 9000 avis envoyés
+[2026-12-05T22:56:09.557+0000] {subprocess.py:106} INFO - 10000 avis envoyés
+[2026-12-05T22:56:09.559+0000] {subprocess.py:106} INFO - 11000 avis envoyés
+[2026-12-05T22:56:09.561+0000] {subprocess.py:106} INFO - 12000 avis envoyés
+[2026-12-05T22:56:09.563+0000] {subprocess.py:106} INFO - 13000 avis envoyés
+[2026-12-05T22:56:09.564+0000] {subprocess.py:106} INFO - 14000 avis envoyés
+[2026-12-05T22:56:09.567+0000] {subprocess.py:106} INFO - 15000 avis envoyés
+[2026-12-05T22:56:09.568+0000] {subprocess.py:106} INFO - 16000 avis envoyés
+[2026-12-05T22:56:09.570+0000] {subprocess.py:106} INFO - 17000 avis envoyés
+[2026-12-05T22:56:09.572+0000] {subprocess.py:106} INFO - 18000 avis envoyés
+[2026-12-05T22:56:09.574+0000] {subprocess.py:106} INFO - 19000 avis envoyés
+[2026-12-05T22:56:09.576+0000] {subprocess.py:106} INFO - 20000 avis envoyés
+[2026-12-05T22:56:09.578+0000] {subprocess.py:106} INFO - 21000 avis envoyés
+[2026-12-05T22:56:09.579+0000] {subprocess.py:106} INFO - 22000 avis envoyés
+[2026-12-05T22:56:09.581+0000] {subprocess.py:106} INFO - 23000 avis envoyés
+[2026-12-05T22:56:09.582+0000] {subprocess.py:106} INFO - 24000 avis envoyés
+[2026-12-05T22:56:09.583+0000] {subprocess.py:106} INFO - 25000 avis envoyés
+[2026-12-05T22:56:09.584+0000] {subprocess.py:106} INFO - 26000 avis envoyés
+[2026-12-05T22:56:09.586+0000] {subprocess.py:106} INFO - 27000 avis envoyés
+[2026-12-05T22:56:09.588+0000] {subprocess.py:106} INFO - 28000 avis envoyés
+[2026-12-05T22:56:09.590+0000] {subprocess.py:106} INFO - 29000 avis envoyés
+[2026-12-05T22:56:09.592+0000] {subprocess.py:106} INFO - 30000 avis envoyés
+[2026-12-05T22:56:09.594+0000] {subprocess.py:106} INFO - 31000 avis envoyés
+[2026-12-05T22:56:09.595+0000] {subprocess.py:106} INFO - 32000 avis envoyés
+[2026-12-05T22:56:09.597+0000] {subprocess.py:106} INFO - 33000 avis envoyés
+[2026-12-05T22:56:09.599+0000] {subprocess.py:106} INFO - 34000 avis envoyés
+[2026-12-05T22:56:09.601+0000] {subprocess.py:106} INFO - 35000 avis envoyés
+[2026-12-05T22:56:09.603+0000] {subprocess.py:106} INFO - 36000 avis envoyés
+[2026-12-05T22:56:09.604+0000] {subprocess.py:106} INFO - 37000 avis envoyés
+[2026-12-05T22:56:09.606+0000] {subprocess.py:106} INFO - 38000 avis envoyés
+[2026-12-05T22:56:09.607+0000] {subprocess.py:106} INFO - 39000 avis envoyés
+[2026-12-05T22:56:09.609+0000] {subprocess.py:106} INFO - 40000 avis envoyés
+[2026-12-05T22:56:09.610+0000] {subprocess.py:106} INFO - 41000 avis envoyés
+[2026-12-05T22:56:09.612+0000] {subprocess.py:106} INFO - 42000 avis envoyés
+[2026-12-05T22:56:09.614+0000] {subprocess.py:106} INFO - 43000 avis envoyés
+[2026-12-05T22:56:09.615+0000] {subprocess.py:106} INFO - 44000 avis envoyés
+[2026-12-05T22:56:09.616+0000] {subprocess.py:106} INFO - 45000 avis envoyés
+[2026-12-05T22:56:09.618+0000] {subprocess.py:106} INFO - 46000 avis envoyés
+[2026-12-05T22:56:09.619+0000] {subprocess.py:106} INFO - 47000 avis envoyés
+[2026-12-05T22:56:09.621+0000] {subprocess.py:106} INFO - 48000 avis envoyés
+[2026-12-05T22:56:09.622+0000] {subprocess.py:106} INFO - 49000 avis envoyés
+[2026-12-05T22:56:09.624+0000] {subprocess.py:106} INFO - 50000 avis envoyés
+[2026-12-05T22:56:09.625+0000] {subprocess.py:106} INFO - 51000 avis envoyés
+[2026-12-05T22:56:09.627+0000] {subprocess.py:106} INFO - 52000 avis envoyés
+[2026-12-05T22:56:09.629+0000] {subprocess.py:106} INFO - 53000 avis envoyés
+[2026-12-05T22:56:09.631+0000] {subprocess.py:106} INFO - 54000 avis envoyés
+[2026-12-05T22:56:09.632+0000] {subprocess.py:106} INFO - 55000 avis envoyés
+[2026-12-05T22:56:09.634+0000] {subprocess.py:106} INFO - 56000 avis envoyés
+[2026-12-05T22:56:09.636+0000] {subprocess.py:106} INFO - 57000 avis envoyés
+[2026-12-05T22:56:09.638+0000] {subprocess.py:106} INFO - 58000 avis envoyés
+[2026-12-05T22:56:09.639+0000] {subprocess.py:106} INFO - 59000 avis envoyés
+[2026-12-05T22:56:09.640+0000] {subprocess.py:106} INFO - 60000 avis envoyés
+[2026-12-05T22:56:09.642+0000] {subprocess.py:106} INFO - 61000 avis envoyés
+[2026-12-05T22:56:09.643+0000] {subprocess.py:106} INFO - 62000 avis envoyés
+[2026-12-05T22:56:09.645+0000] {subprocess.py:106} INFO - 63000 avis envoyés
+[2026-12-05T22:56:09.646+0000] {subprocess.py:106} INFO - 64000 avis envoyés
+[2026-12-05T22:56:09.648+0000] {subprocess.py:106} INFO - 
+[2026-12-05T22:56:09.650+0000] {subprocess.py:106} INFO - Terminé : 64295 avis envoyés vers Kafka.
+[2026-12-05T22:56:09.651+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-12-05T22:56:09.682+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-05T22:56:09.684+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=avis_apps_01_ingestion_kafka, task_id=executer_traitement, run_id=manual__2026-12-05T22:55:37+00:00__avis_apps_01_ingestion_kafka, execution_date=20261205T225543, start_date=20261205T225548, end_date=20261205T225609
+[2026-12-05T22:56:09.741+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-05T22:56:09.753+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-05T22:56:09.754+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

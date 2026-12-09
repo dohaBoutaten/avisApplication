@@ -1,0 +1,28 @@
+[2026-12-06T00:00:10.518+0000] {processor.py:186} INFO - Started process (PID=1393) to work on /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:00:10.522+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_07_classification_vers_gold.py for tasks to queue
+[2026-12-06T00:00:10.530+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:10.529+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:00:10.620+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_07_classification_vers_gold' retrieved from /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:00:10.746+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:10.745+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:00:10.795+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:10.794+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_07_classification_vers_gold to None, run_after=None
+[2026-12-06T00:00:10.841+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_07_classification_vers_gold.py took 0.340 seconds
+[2026-12-06T00:00:41.311+0000] {processor.py:186} INFO - Started process (PID=1405) to work on /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:00:41.317+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_07_classification_vers_gold.py for tasks to queue
+[2026-12-06T00:00:41.325+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:41.324+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:00:41.370+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_07_classification_vers_gold' retrieved from /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:00:41.423+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:41.422+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:00:41.456+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:00:41.456+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_07_classification_vers_gold to None, run_after=None
+[2026-12-06T00:00:41.506+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_07_classification_vers_gold.py took 0.212 seconds
+[2026-12-06T00:01:13.133+0000] {processor.py:186} INFO - Started process (PID=1417) to work on /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:01:13.156+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_07_classification_vers_gold.py for tasks to queue
+[2026-12-06T00:01:13.171+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:13.170+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:01:13.281+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_07_classification_vers_gold' retrieved from /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:01:13.410+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:13.410+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:01:13.487+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:13.486+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_07_classification_vers_gold to None, run_after=None
+[2026-12-06T00:01:13.580+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_07_classification_vers_gold.py took 0.480 seconds
+[2026-12-06T00:01:44.392+0000] {processor.py:186} INFO - Started process (PID=1429) to work on /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:01:44.397+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_07_classification_vers_gold.py for tasks to queue
+[2026-12-06T00:01:44.404+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:44.402+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:01:44.592+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_07_classification_vers_gold' retrieved from /opt/airflow/dags/avis_apps_07_classification_vers_gold.py
+[2026-12-06T00:01:44.713+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:44.712+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:01:44.838+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:44.837+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_07_classification_vers_gold to None, run_after=None
+[2026-12-06T00:01:44.994+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_07_classification_vers_gold.py took 0.621 seconds

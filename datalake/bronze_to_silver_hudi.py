@@ -116,7 +116,7 @@ def main():
     (
         df_silver.write.format("hudi")
         .options(**hudi_options)
-        .mode("overwrite")
+        .mode("append")
         .save(SILVER_HUDI_PATH)
     )
 

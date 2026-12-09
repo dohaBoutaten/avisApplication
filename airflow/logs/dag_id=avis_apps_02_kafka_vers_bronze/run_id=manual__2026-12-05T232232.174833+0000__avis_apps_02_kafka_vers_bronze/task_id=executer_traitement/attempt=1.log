@@ -1,0 +1,23 @@
+[2026-12-05T23:23:23.195+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-05T23:23:23.208+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: avis_apps_02_kafka_vers_bronze.executer_traitement manual__2026-12-05T23:22:32.174833+00:00__avis_apps_02_kafka_vers_bronze [queued]>
+[2026-12-05T23:23:23.217+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: avis_apps_02_kafka_vers_bronze.executer_traitement manual__2026-12-05T23:22:32.174833+00:00__avis_apps_02_kafka_vers_bronze [queued]>
+[2026-12-05T23:23:23.219+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-12-05T23:23:23.239+0000] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): executer_traitement> on 2026-12-05 23:23:19.799799+00:00
+[2026-12-05T23:23:23.245+0000] {standard_task_runner.py:72} INFO - Started process 259 to run task
+[2026-12-05T23:23:23.250+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'avis_apps_02_kafka_vers_bronze', 'executer_traitement', 'manual__2026-12-05T23:22:32.174833+00:00__avis_apps_02_kafka_vers_bronze', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/avis_apps_02_kafka_vers_bronze.py', '--cfg-path', '/tmp/tmp4mwuji0_']
+[2026-12-05T23:23:23.257+0000] {standard_task_runner.py:105} INFO - Job 7: Subtask executer_traitement
+[2026-12-05T23:23:23.364+0000] {task_command.py:467} INFO - Running <TaskInstance: avis_apps_02_kafka_vers_bronze.executer_traitement manual__2026-12-05T23:22:32.174833+00:00__avis_apps_02_kafka_vers_bronze [running]> on host 88b6fcc5b35d
+[2026-12-05T23:23:23.495+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='IL-12' AIRFLOW_CTX_DAG_ID='avis_apps_02_kafka_vers_bronze' AIRFLOW_CTX_TASK_ID='executer_traitement' AIRFLOW_CTX_EXECUTION_DATE='2026-12-05T23:23:19.799799+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-05T23:22:32.174833+00:00__avis_apps_02_kafka_vers_bronze'
+[2026-12-05T23:23:23.498+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-05T23:23:23.530+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-12-05T23:23:23.534+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/project && KAFKA_SERVER=kafka:29092 KAFKA_TOPIC=avis_apps MINIO_ENDPOINT=minio:9000 MINIO_ACCESS_KEY=admin MINIO_SECRET_KEY=password123 python /opt/project/datalake/kafka_to_bronze.py']
+[2026-12-05T23:23:23.543+0000] {subprocess.py:99} INFO - Output:
+[2026-12-05T23:23:47.303+0000] {subprocess.py:106} INFO - Connexion au topic Kafka : avis_apps
+[2026-12-05T23:23:47.306+0000] {subprocess.py:106} INFO - Nombre total d'avis lus depuis Kafka : 64295
+[2026-12-05T23:23:47.309+0000] {subprocess.py:106} INFO - Succès : 64295 avis enregistrés dans s3://datalake/bronze/avis_apps/ingestion_date=2026-12-05/avis_apps_raw_232346.jsonl
+[2026-12-05T23:23:47.370+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-12-05T23:23:47.396+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-05T23:23:47.398+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=avis_apps_02_kafka_vers_bronze, task_id=executer_traitement, run_id=manual__2026-12-05T23:22:32.174833+00:00__avis_apps_02_kafka_vers_bronze, execution_date=20261205T232319, start_date=20261205T232323, end_date=20261205T232347
+[2026-12-05T23:23:47.485+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-05T23:23:47.497+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-05T23:23:47.499+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
