@@ -1,4 +1,0 @@
-_hoodie_commit_time,_hoodie_commit_seqno,_hoodie_record_key,_hoodie_partition_path,_hoodie_file_name,sentiment,total_reviews,avg_polarity,avg_subjectivity,avg_char_length,avg_word_count,updated_at
-20261205232612003,20261205232612003_0_0,Positive,"",6e164777-2a05-4f9d-a8fc-bb8ed4aa75db-0_0-113-142_20261205232612003.parquet,Positive,19015,0.3826,0.5701,112.0,18.2,2026-12-05T23:26:12.035Z
-20261205232612003,20261205232612003_0_1,Negative,"",6e164777-2a05-4f9d-a8fc-bb8ed4aa75db-0_0-113-142_20261205232612003.parquet,Negative,6321,-0.2637,0.5378,130.7,21.1,2026-12-05T23:26:12.035Z
-20261205232612003,20261205232612003_0_2,Neutral,"",6e164777-2a05-4f9d-a8fc-bb8ed4aa75db-0_0-113-142_20261205232612003.parquet,Neutral,4356,0.0,0.0773,50.1,8.3,2026-12-05T23:26:12.035Z

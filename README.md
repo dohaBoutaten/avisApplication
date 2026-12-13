@@ -423,6 +423,7 @@ L'interface permet de :
 
 ```powershell
 docker exec avis-airflow airflow dags list
+docker exec -it avis-airflow airflow users reset-password --username admin     
 ```
 
 **Déclencher un DAG :**

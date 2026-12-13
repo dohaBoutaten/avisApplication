@@ -1,0 +1,32 @@
+[2026-12-13T00:11:59.189+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-13T00:11:59.206+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: avis_apps_pipeline_global.run_09_export_dashboard manual__2026-12-13T00:02:42.273546+00:00 [queued]>
+[2026-12-13T00:11:59.215+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: avis_apps_pipeline_global.run_09_export_dashboard manual__2026-12-13T00:02:42.273546+00:00 [queued]>
+[2026-12-13T00:11:59.216+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2026-12-13T00:11:59.236+0000] {taskinstance.py:2890} INFO - Executing <Task(TriggerDagRunOperator): run_09_export_dashboard> on 2026-12-13 00:02:42.273546+00:00
+[2026-12-13T00:11:59.243+0000] {standard_task_runner.py:72} INFO - Started process 1199 to run task
+[2026-12-13T00:11:59.247+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'avis_apps_pipeline_global', 'run_09_export_dashboard', 'manual__2026-12-13T00:02:42.273546+00:00', '--job-id', '41', '--raw', '--subdir', 'DAGS_FOLDER/avis_apps_pipeline_global.py', '--cfg-path', '/tmp/tmppk6vygfx']
+[2026-12-13T00:11:59.250+0000] {standard_task_runner.py:105} INFO - Job 41: Subtask run_09_export_dashboard
+[2026-12-13T00:11:59.294+0000] {task_command.py:467} INFO - Running <TaskInstance: avis_apps_pipeline_global.run_09_export_dashboard manual__2026-12-13T00:02:42.273546+00:00 [running]> on host 8454a7dc11ab
+[2026-12-13T00:11:59.368+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='avis_application' AIRFLOW_CTX_DAG_ID='avis_apps_pipeline_global' AIRFLOW_CTX_TASK_ID='run_09_export_dashboard' AIRFLOW_CTX_EXECUTION_DATE='2026-12-13T00:02:42.273546+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-13T00:02:42.273546+00:00'
+[2026-12-13T00:11:59.371+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-13T00:11:59.457+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2026-12-13T00:11:59.496+0000] {taskinstance.py:289} INFO - Pausing task as DEFERRED. dag_id=avis_apps_pipeline_global, task_id=run_09_export_dashboard, run_id=manual__2026-12-13T00:02:42.273546+00:00, execution_date=20261213T000242, start_date=20261213T001159
+[2026-12-13T00:11:59.498+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-13T00:11:59.543+0000] {local_task_job_runner.py:260} INFO - Task exited with return code 100 (task deferral)
+[2026-12-13T00:11:59.546+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
+[2026-12-13T00:12:50.397+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-13T00:12:50.412+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: avis_apps_pipeline_global.run_09_export_dashboard manual__2026-12-13T00:02:42.273546+00:00 [queued]>
+[2026-12-13T00:12:50.421+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: avis_apps_pipeline_global.run_09_export_dashboard manual__2026-12-13T00:02:42.273546+00:00 [queued]>
+[2026-12-13T00:12:50.422+0000] {taskinstance.py:2865} INFO - Resuming after deferral
+[2026-12-13T00:12:50.443+0000] {taskinstance.py:2890} INFO - Executing <Task(TriggerDagRunOperator): run_09_export_dashboard> on 2026-12-13 00:02:42.273546+00:00
+[2026-12-13T00:12:50.453+0000] {standard_task_runner.py:72} INFO - Started process 1240 to run task
+[2026-12-13T00:12:50.458+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'avis_apps_pipeline_global', 'run_09_export_dashboard', 'manual__2026-12-13T00:02:42.273546+00:00', '--job-id', '43', '--raw', '--subdir', 'DAGS_FOLDER/avis_apps_pipeline_global.py', '--cfg-path', '/tmp/tmp_dgr7h_u']
+[2026-12-13T00:12:50.463+0000] {standard_task_runner.py:105} INFO - Job 43: Subtask run_09_export_dashboard
+[2026-12-13T00:12:50.511+0000] {task_command.py:467} INFO - Running <TaskInstance: avis_apps_pipeline_global.run_09_export_dashboard manual__2026-12-13T00:02:42.273546+00:00 [running]> on host 8454a7dc11ab
+[2026-12-13T00:12:50.568+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-13T00:12:50.574+0000] {trigger_dagrun.py:295} INFO - avis_apps_09_export_dashboard finished with allowed state success
+[2026-12-13T00:12:50.581+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-13T00:12:50.583+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=avis_apps_pipeline_global, task_id=run_09_export_dashboard, run_id=manual__2026-12-13T00:02:42.273546+00:00, execution_date=20261213T000242, start_date=20261213T001159, end_date=20261213T001250
+[2026-12-13T00:12:50.634+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-13T00:12:50.649+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-13T00:12:50.651+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
