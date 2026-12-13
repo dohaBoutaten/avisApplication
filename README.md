@@ -390,10 +390,8 @@ Le pipeline comporte les DAGs suivants :
 | `avis_apps_05_export_avis_nettoyes` | Exportation des avis nettoyés |
 | `avis_apps_06_classification_mllib` | Exécution de la classification MLlib |
 | `avis_apps_07_classification_vers_gold` | Intégration des résultats de classification dans Gold |
-| `avis_apps_08_topics_lda` | Identification des thèmes avec LDA |
-| `avis_apps_09_lda_vers_gold` | Intégration des thèmes LDA dans Gold |
-| `avis_apps_10_controle_qualite` | Vérification de la qualité des données |
-| `avis_apps_11_export_dashboard` | Préparation des données pour le tableau de bord |
+| `avis_apps_08_controle_qualite` | Vérification de la qualité des données |
+| `avis_apps_09_export_dashboard` | Préparation des données pour le tableau de bord |
 
 ### 14.3 Exécution et supervision
 
@@ -423,6 +421,7 @@ L'interface permet de :
 
 ```powershell
 docker exec avis-airflow airflow dags list
+
 docker exec -it avis-airflow airflow users reset-password --username admin     
 ```
 
@@ -481,7 +480,6 @@ Le tableau de bord est organisé en plusieurs espaces d'analyse afin de facilite
 | Comparaison des applications | Comparaison des volumes et des proportions de sentiments par application |
 | Points forts et vigilance | Identification des applications ayant les meilleurs et les plus faibles soldes de sentiment |
 | Classification MLlib | Matrice de confusion, Accuracy, précision, rappel et F1-score |
-| Analyse LDA | Visualisation des thèmes et des mots les plus représentatifs |
 | Exploration des données | Consultation et téléchargement des tables analytiques au format CSV |
 
 ### 15.4 Filtrage interactif des applications
@@ -511,26 +509,12 @@ Le tableau de bord permet notamment de :
 
 Les graphiques interactifs facilitent l'exploration des résultats et la comparaison des différentes applications.
 
-### 15.6 Organisation des fichiers
 
-La partie visualisation est organisée comme suit :
-
-```text
-dashboard/
-├── app.py
-└── data/
-    ├── app_summary/
-    ├── sentiment_by_app/
-    ├── sentiment_global/
-    ├── classification/
-    └── lda_topics/
-```
 
 Le fichier `app.py` contient le code de l'application Streamlit.
 
-Les dossiers de données contiennent les exports CSV utilisés pour construire les indicateurs et les graphiques.
 
-### 15.7 Lancement du tableau de bord
+### 15.6 Lancement du tableau de bord
 
 Depuis le répertoire du projet :
 
@@ -547,7 +531,7 @@ L'application est ensuite accessible dans le navigateur à l'adresse :
 http://localhost:8501
 ```
 
-### 15.8 Résultat obtenu
+### 15.7 Résultat obtenu
 
 Le tableau de bord constitue une interface de pilotage analytique qui facilite l'exploitation des résultats produits par les traitements Big Data.
 

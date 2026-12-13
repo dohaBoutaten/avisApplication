@@ -21664,3 +21664,248 @@ File Path                                                   PID    Runtime      
 /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T00:45:27                      10
 /opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T00:45:31                      10
 ================================================================================
+[2026-12-13T00:46:15.820+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.21s           2026-12-13T00:45:56                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.21s           2026-12-13T00:46:15                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T00:45:54                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T00:46:01                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T00:45:58                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:45:46                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T00:45:47                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T00:46:01                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T00:45:55                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.21s           2026-12-13T00:46:00                      10
+================================================================================
+[2026-12-13T00:46:46.212+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  1.11s           2026-12-13T00:46:29                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.21s           2026-12-13T00:46:30                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T00:46:32                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T00:46:33                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:46:17                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.21s           2026-12-13T00:46:46                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T00:46:26                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T00:46:18                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.21s           2026-12-13T00:46:27                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T00:46:24                      10
+================================================================================
+[2026-12-13T00:47:16.870+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.52s           2026-12-13T00:47:01                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:46:47                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.21s           2026-12-13T00:47:16                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T00:46:48                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T00:47:00                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.21s           2026-12-13T00:46:57                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T00:46:56                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T00:47:02                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T00:46:55                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T00:47:04                      10
+================================================================================
+[2026-12-13T00:47:47.508+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T00:47:25                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T00:47:30                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.21s           2026-12-13T00:47:28                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.21s           2026-12-13T00:47:47                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:47:18                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T00:47:27                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T00:47:33                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T00:47:34                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.21s           2026-12-13T00:47:32                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T00:47:19                      10
+================================================================================
+[2026-12-13T00:47:52.508+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-12-13T00:47:52.678+0000] {manager.py:824} INFO - There are 10 files in /opt/airflow/dags
+[2026-12-13T00:48:18.155+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.21s           2026-12-13T00:47:59                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T00:47:49                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T00:48:01                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T00:47:56                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.21s           2026-12-13T00:48:18                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T00:47:57                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.21s           2026-12-13T00:48:03                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T00:48:05                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T00:48:03                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:47:48                      10
+================================================================================
+[2026-12-13T00:48:48.838+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.31s           2026-12-13T00:48:20                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.21s           2026-12-13T00:48:48                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.21s           2026-12-13T00:48:29                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T00:48:27                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T00:48:32                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T00:48:28                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.21s           2026-12-13T00:48:33                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:48:19                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T00:48:34                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T00:48:35                      10
+================================================================================
+[2026-12-13T00:58:25.575+0000] {manager.py:483} INFO - Processing files using up to 1 processes at a time 
+[2026-12-13T00:58:25.578+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-12-13T00:58:25.580+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-12-13T00:58:25.581+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-12-13T00:58:26.014+0000] {manager.py:824} INFO - There are 10 files in /opt/airflow/dags
+[2026-12-13T00:58:28.906+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T00:58:27                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:58:26                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.20s           2026-12-13T00:58:28                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    0           0                                                            0
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  0           0                                                            0
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 0           0                                                            0
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   0           0                                                            0
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               0           0                                                            0
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               0           0                                                            0
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       0           0                                                            0
+================================================================================
+[2026-12-13T00:58:59.954+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:58:57                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T00:58:30                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T00:58:59                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T00:58:33                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.21s           2026-12-13T00:58:34                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.20s           2026-12-13T00:58:35                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.20s           2026-12-13T00:58:58                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.20s           2026-12-13T00:58:30                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.20s           2026-12-13T00:58:37                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.20s           2026-12-13T00:58:31                      10
+================================================================================
+[2026-12-13T00:59:30.739+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T00:59:07                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T00:59:29                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.21s           2026-12-13T00:59:06                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T00:59:05                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T00:59:01                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:59:28                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T00:59:06                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.20s           2026-12-13T00:59:03                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.20s           2026-12-13T00:59:30                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.20s           2026-12-13T00:59:02                      10
+================================================================================
+[2026-12-13T01:00:02.209+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.41s           2026-12-13T01:00:02                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.30s           2026-12-13T01:00:00                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T00:59:58                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T00:59:35                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.21s           2026-12-13T00:59:34                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.21s           2026-12-13T00:59:33                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T00:59:32                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.21s           2026-12-13T00:59:36                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T00:59:37                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.20s           2026-12-13T00:59:38                      10
+================================================================================
+[2026-12-13T01:00:32.483+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.32s           2026-12-13T01:00:09                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.32s           2026-12-13T01:00:05                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.31s           2026-12-13T01:00:04                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.31s           2026-12-13T01:00:08                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.31s           2026-12-13T01:00:11                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.31s           2026-12-13T01:00:07                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T01:00:31                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T01:00:02                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T01:00:32                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T01:00:29                      10
+================================================================================
+[2026-12-13T01:01:02.986+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.21s           2026-12-13T01:00:35                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.21s           2026-12-13T01:00:36                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T01:01:01                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T01:00:41                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T01:01:00                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T01:01:02                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.20s           2026-12-13T01:00:38                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.20s           2026-12-13T01:00:40                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.20s           2026-12-13T01:00:37                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.20s           2026-12-13T01:00:33                      10
+================================================================================
+[2026-12-13T01:01:33.537+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.21s           2026-12-13T01:01:06                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T01:01:10                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.21s           2026-12-13T01:01:04                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.21s           2026-12-13T01:01:11                      10
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T01:01:30                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T01:01:32                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T01:01:33                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T01:01:07                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.20s           2026-12-13T01:01:09                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.20s           2026-12-13T01:01:05                      10
+================================================================================
+[2026-12-13T01:02:04.106+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                   PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+----------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/avis_apps_09_export_dashboard.py                                   1           0  0.21s           2026-12-13T01:02:01                      10
+/opt/airflow/dags/avis_apps_07_classification_vers_gold.py                           1           0  0.21s           2026-12-13T01:02:04                      10
+/opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py                                  1           0  0.21s           2026-12-13T01:01:39                      10
+/opt/airflow/dags/avis_apps_01_ingestion_kafka.py                                    1           0  0.21s           2026-12-13T01:01:41                      10
+/opt/airflow/dags/avis_apps_03_bronze_vers_silver.py                                 1           0  0.21s           2026-12-13T01:01:38                      10
+/opt/airflow/dags/avis_apps_08_controle_qualite.py                                   1           0  0.21s           2026-12-13T01:02:02                      10
+/opt/airflow/dags/avis_apps_05_export_avis_nettoyes.py                               1           0  0.20s           2026-12-13T01:01:36                      10
+/opt/airflow/dags/avis_apps_06_classification_mllib.py                               1           0  0.20s           2026-12-13T01:01:34                      10
+/opt/airflow/dags/avis_apps_pipeline_global.py                                       1           0  0.20s           2026-12-13T01:01:42                      10
+/opt/airflow/dags/avis_apps_04_silver_vers_gold.py                                   1           0  0.20s           2026-12-13T01:01:37                      10
+================================================================================

@@ -530,3 +530,101 @@
 [2026-12-13T00:45:58.079+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:45:58.079+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2026-12-13T00:45:58.098+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:45:58.097+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
 [2026-12-13T00:45:58.132+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.111 seconds
+[2026-12-13T00:46:28.483+0000] {processor.py:186} INFO - Started process (PID=1901) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:46:28.487+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T00:46:28.490+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:46:28.490+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:46:28.509+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:46:29.054+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:46:29.052+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T00:46:29.294+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:46:29.294+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T00:46:29.467+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.992 seconds
+[2026-12-13T00:46:59.874+0000] {processor.py:186} INFO - Started process (PID=1911) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:46:59.876+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T00:46:59.879+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:46:59.878+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:46:59.898+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:46:59.934+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:46:59.934+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T00:46:59.959+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:46:59.959+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T00:46:59.989+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.122 seconds
+[2026-12-13T00:47:30.639+0000] {processor.py:186} INFO - Started process (PID=1921) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:47:30.641+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T00:47:30.643+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:47:30.643+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:47:30.660+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:47:30.680+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:47:30.680+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T00:47:30.697+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:47:30.697+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T00:47:30.731+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.098 seconds
+[2026-12-13T00:48:01.261+0000] {processor.py:186} INFO - Started process (PID=1931) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:48:01.263+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T00:48:01.265+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:48:01.264+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:48:01.284+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:48:01.307+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:48:01.307+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T00:48:01.322+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:48:01.321+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T00:48:01.360+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.105 seconds
+[2026-12-13T00:48:31.899+0000] {processor.py:186} INFO - Started process (PID=1941) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:48:31.901+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T00:48:31.904+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:48:31.903+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:48:31.921+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:48:31.943+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:48:31.943+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T00:48:31.959+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:48:31.959+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T00:48:31.988+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.095 seconds
+[2026-12-13T00:49:02.806+0000] {processor.py:186} INFO - Started process (PID=1951) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:49:02.808+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T00:49:02.811+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:49:02.810+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:49:02.827+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:49:02.847+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:49:02.847+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T00:49:02.864+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:49:02.864+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T00:49:02.893+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.093 seconds
+[2026-12-13T00:58:33.024+0000] {processor.py:186} INFO - Started process (PID=73) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:58:33.026+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T00:58:33.030+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:58:33.029+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:58:33.053+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:58:33.099+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:58:33.098+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T00:58:33.126+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:58:33.126+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T00:58:33.160+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.143 seconds
+[2026-12-13T00:59:04.884+0000] {processor.py:186} INFO - Started process (PID=93) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:59:04.886+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T00:59:04.890+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:59:04.890+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:59:04.914+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:59:04.942+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:59:04.941+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T00:59:04.960+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:59:04.959+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T00:59:04.988+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.112 seconds
+[2026-12-13T00:59:35.715+0000] {processor.py:186} INFO - Started process (PID=103) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:59:35.719+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T00:59:35.742+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:59:35.724+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:59:35.765+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T00:59:35.790+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:59:35.789+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T00:59:35.805+0000] {logging_mixin.py:190} INFO - [2026-12-13T00:59:35.805+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T00:59:35.830+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.130 seconds
+[2026-12-13T01:00:06.852+0000] {processor.py:186} INFO - Started process (PID=113) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:00:06.855+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T01:00:06.866+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:00:06.864+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:00:06.929+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:00:06.991+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:00:06.991+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T01:00:07.026+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:00:07.025+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T01:00:07.062+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.230 seconds
+[2026-12-13T01:00:37.316+0000] {processor.py:186} INFO - Started process (PID=123) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:00:37.318+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T01:00:37.321+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:00:37.321+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:00:37.347+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:00:37.370+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:00:37.369+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T01:00:37.386+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:00:37.385+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T01:00:37.443+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.133 seconds
+[2026-12-13T01:01:07.727+0000] {processor.py:186} INFO - Started process (PID=133) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:01:07.728+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T01:01:07.731+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:01:07.731+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:01:07.755+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:01:07.772+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:01:07.772+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T01:01:07.801+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:01:07.801+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T01:01:07.844+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.123 seconds
+[2026-12-13T01:01:38.087+0000] {processor.py:186} INFO - Started process (PID=143) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:01:38.089+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T01:01:38.092+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:01:38.092+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:01:38.111+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:01:38.129+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:01:38.128+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T01:01:38.145+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:01:38.144+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T01:01:38.173+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.092 seconds
+[2026-12-13T01:02:08.459+0000] {processor.py:186} INFO - Started process (PID=153) to work on /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:02:08.460+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py for tasks to queue
+[2026-12-13T01:02:08.464+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:02:08.464+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:02:08.486+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_03_bronze_vers_silver' retrieved from /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py
+[2026-12-13T01:02:08.505+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:02:08.504+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-13T01:02:08.525+0000] {logging_mixin.py:190} INFO - [2026-12-13T01:02:08.524+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_03_bronze_vers_silver to None, run_after=None
+[2026-12-13T01:02:08.560+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_03_bronze_vers_silver.py took 0.108 seconds
