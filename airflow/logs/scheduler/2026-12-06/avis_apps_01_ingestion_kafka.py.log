@@ -26,3 +26,135 @@
 [2026-12-06T00:01:39.637+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:39.636+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2026-12-06T00:01:39.683+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:39.682+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
 [2026-12-06T00:01:39.750+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.247 seconds
+[2026-12-06T00:02:10.136+0000] {processor.py:186} INFO - Started process (PID=1439) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:02:10.143+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:02:10.154+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:10.152+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:02:10.235+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:02:10.348+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:10.346+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:02:10.478+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:10.477+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:02:10.556+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.446 seconds
+[2026-12-06T00:02:41.640+0000] {processor.py:186} INFO - Started process (PID=1451) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:02:41.647+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:02:41.657+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:41.655+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:02:41.735+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:02:41.797+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:41.796+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:02:41.852+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:41.852+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:02:41.921+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.306 seconds
+[2026-12-06T00:03:12.407+0000] {processor.py:186} INFO - Started process (PID=1463) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:03:12.411+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:03:12.417+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:12.415+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:03:12.454+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:03:12.504+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:12.503+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:03:12.543+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:12.542+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:03:12.607+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.223 seconds
+[2026-12-06T00:03:43.395+0000] {processor.py:186} INFO - Started process (PID=1475) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:03:43.398+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:03:43.404+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:43.403+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:03:43.445+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:03:43.502+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:43.502+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:03:43.541+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:43.540+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:03:43.605+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.224 seconds
+[2026-12-06T00:04:14.655+0000] {processor.py:186} INFO - Started process (PID=1487) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:04:14.662+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:04:14.669+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:14.668+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:04:14.778+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:04:14.843+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:14.842+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:04:14.881+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:14.881+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:04:14.944+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.321 seconds
+[2026-12-06T00:04:45.390+0000] {processor.py:186} INFO - Started process (PID=1499) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:04:45.395+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:04:45.405+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:45.401+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:04:45.467+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:04:45.538+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:45.537+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:04:45.602+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:45.601+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:04:45.674+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.306 seconds
+[2026-12-06T00:05:16.630+0000] {processor.py:186} INFO - Started process (PID=1511) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:05:16.638+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:05:16.651+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:16.649+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:05:16.725+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:05:16.822+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:16.821+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:05:16.903+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:16.899+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:05:17.048+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.447 seconds
+[2026-12-06T00:05:48.365+0000] {processor.py:186} INFO - Started process (PID=1523) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:05:48.373+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:05:48.385+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:48.383+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:05:48.474+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:05:48.571+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:48.569+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:05:48.648+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:48.647+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:05:48.833+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.498 seconds
+[2026-12-06T00:06:19.343+0000] {processor.py:186} INFO - Started process (PID=1535) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:06:19.346+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:06:19.350+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:19.349+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:06:19.386+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:06:19.426+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:19.425+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:06:19.463+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:19.463+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:06:19.519+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.187 seconds
+[2026-12-06T00:06:50.040+0000] {processor.py:186} INFO - Started process (PID=1547) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:06:50.044+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:06:50.050+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:50.049+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:06:50.089+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:06:50.177+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:50.177+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:06:50.233+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:50.232+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:06:50.323+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.300 seconds
+[2026-12-06T00:07:21.080+0000] {processor.py:186} INFO - Started process (PID=1559) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:07:21.086+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:07:21.094+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:21.092+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:07:21.193+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:07:21.304+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:21.303+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:07:21.464+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:21.451+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:07:21.564+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.511 seconds
+[2026-12-06T00:07:52.013+0000] {processor.py:186} INFO - Started process (PID=1571) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:07:52.021+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:07:52.029+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:52.027+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:07:52.110+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:07:52.199+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:52.198+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:07:52.270+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:52.269+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:07:52.384+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.396 seconds
+[2026-12-06T00:08:22.784+0000] {processor.py:186} INFO - Started process (PID=1583) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:08:22.788+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:08:22.793+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:22.792+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:08:22.839+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:08:22.891+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:22.890+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:08:22.932+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:22.931+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:08:22.995+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.228 seconds
+[2026-12-06T00:08:54.089+0000] {processor.py:186} INFO - Started process (PID=1595) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:08:54.098+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:08:54.108+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:54.106+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:08:54.196+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:08:54.300+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:54.300+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:08:54.341+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:54.341+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:08:54.401+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.347 seconds
+[2026-12-06T00:09:25.099+0000] {processor.py:186} INFO - Started process (PID=1607) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:09:25.102+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:09:25.106+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:25.106+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:09:25.150+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:09:25.297+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:25.295+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:09:25.454+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:25.453+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:09:25.529+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.442 seconds
+[2026-12-06T00:09:56.087+0000] {processor.py:186} INFO - Started process (PID=1619) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:09:56.091+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:09:56.100+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:56.096+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:09:56.157+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:09:56.242+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:56.240+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:09:56.299+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:56.298+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:09:56.380+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.313 seconds
+[2026-12-06T00:10:27.387+0000] {processor.py:186} INFO - Started process (PID=1631) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:10:27.394+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:10:27.403+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:27.402+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:10:27.454+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:10:27.509+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:27.508+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:10:27.546+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:27.546+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:10:27.607+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.248 seconds
+[2026-12-06T00:10:58.199+0000] {processor.py:186} INFO - Started process (PID=1643) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:10:58.203+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:10:58.209+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:58.207+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:10:58.254+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:10:58.316+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:58.315+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:10:58.358+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:58.357+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None
+[2026-12-06T00:10:58.419+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_01_ingestion_kafka.py took 0.236 seconds
+[2026-12-06T00:11:29.338+0000] {processor.py:186} INFO - Started process (PID=1655) to work on /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:11:29.368+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_01_ingestion_kafka.py for tasks to queue
+[2026-12-06T00:11:29.376+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:29.374+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:11:29.489+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_01_ingestion_kafka' retrieved from /opt/airflow/dags/avis_apps_01_ingestion_kafka.py
+[2026-12-06T00:11:29.803+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:29.802+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:11:29.960+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:29.959+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_01_ingestion_kafka to None, run_after=None

@@ -26,3 +26,129 @@
 [2026-12-06T00:01:48.265+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:48.264+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2026-12-06T00:01:48.294+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:48.293+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
 [2026-12-06T00:01:48.345+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.179 seconds
+[2026-12-06T00:02:18.853+0000] {processor.py:186} INFO - Started process (PID=1443) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:02:18.865+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:02:18.872+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:18.871+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:02:18.930+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:02:19.048+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:19.036+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:02:19.196+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:19.196+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:02:19.337+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.519 seconds
+[2026-12-06T00:02:50.102+0000] {processor.py:186} INFO - Started process (PID=1455) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:02:50.108+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:02:50.115+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:50.114+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:02:50.179+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:02:50.275+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:50.274+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:02:50.332+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:50.331+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:02:50.417+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.335 seconds
+[2026-12-06T00:03:21.427+0000] {processor.py:186} INFO - Started process (PID=1467) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:03:21.434+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:03:21.445+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:21.442+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:03:21.523+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:03:21.613+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:21.612+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:03:21.682+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:21.681+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:03:21.818+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.422 seconds
+[2026-12-06T00:03:52.549+0000] {processor.py:186} INFO - Started process (PID=1479) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:03:52.553+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:03:52.560+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:52.559+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:03:52.602+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:03:52.647+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:52.646+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:03:52.679+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:52.678+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:03:52.729+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.197 seconds
+[2026-12-06T00:04:23.530+0000] {processor.py:186} INFO - Started process (PID=1491) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:04:23.534+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:04:23.539+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:23.538+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:04:23.579+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:04:23.625+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:23.624+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:04:23.663+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:23.662+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:04:23.723+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.208 seconds
+[2026-12-06T00:04:54.520+0000] {processor.py:186} INFO - Started process (PID=1503) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:04:54.525+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:04:54.533+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:54.531+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:04:54.584+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:04:54.680+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:54.679+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:04:54.713+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:54.712+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:04:54.834+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.349 seconds
+[2026-12-06T00:05:25.783+0000] {processor.py:186} INFO - Started process (PID=1515) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:05:25.791+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:05:25.801+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:25.799+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:05:25.891+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:05:26.007+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:26.006+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:05:26.096+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:26.095+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:05:26.271+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.530 seconds
+[2026-12-06T00:05:56.763+0000] {processor.py:186} INFO - Started process (PID=1527) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:05:56.769+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:05:56.781+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:56.778+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:05:56.827+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:05:56.883+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:56.882+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:05:56.948+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:56.948+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:05:57.199+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.467 seconds
+[2026-12-06T00:06:27.667+0000] {processor.py:186} INFO - Started process (PID=1539) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:06:27.670+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:06:27.674+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:27.673+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:06:27.708+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:06:27.748+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:27.747+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:06:27.783+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:27.782+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:06:27.898+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.242 seconds
+[2026-12-06T00:06:59.757+0000] {processor.py:186} INFO - Started process (PID=1551) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:06:59.761+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:06:59.765+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:59.764+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:06:59.812+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:06:59.874+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:59.873+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:06:59.917+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:59.916+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:06:59.979+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.236 seconds
+[2026-12-06T00:07:30.671+0000] {processor.py:186} INFO - Started process (PID=1563) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:07:30.675+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:07:30.680+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:30.679+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:07:30.721+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:07:30.757+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:30.756+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:07:30.795+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:30.794+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:07:30.911+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.254 seconds
+[2026-12-06T00:08:01.433+0000] {processor.py:186} INFO - Started process (PID=1575) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:08:01.440+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:08:01.449+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:01.447+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:08:01.502+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:08:01.664+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:01.663+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:08:01.762+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:01.761+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:08:01.844+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.445 seconds
+[2026-12-06T00:08:32.634+0000] {processor.py:186} INFO - Started process (PID=1587) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:08:32.637+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:08:32.645+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:32.644+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:08:32.696+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:08:32.957+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:32.882+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:08:33.075+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:33.075+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:08:33.421+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.802 seconds
+[2026-12-06T00:09:03.724+0000] {processor.py:186} INFO - Started process (PID=1599) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:09:03.729+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:09:03.738+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:03.736+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:09:03.779+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:09:03.832+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:03.832+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:09:03.877+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:03.876+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:09:03.944+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.242 seconds
+[2026-12-06T00:09:35.002+0000] {processor.py:186} INFO - Started process (PID=1611) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:09:35.006+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:09:35.011+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:35.010+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:09:35.084+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:09:35.319+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:35.318+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:09:35.433+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:35.432+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:09:35.576+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.586 seconds
+[2026-12-06T00:10:06.409+0000] {processor.py:186} INFO - Started process (PID=1623) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:10:06.412+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:10:06.417+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:06.416+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:10:06.454+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:10:06.512+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:06.511+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:10:06.747+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:06.746+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:10:06.870+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.480 seconds
+[2026-12-06T00:10:37.675+0000] {processor.py:186} INFO - Started process (PID=1635) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:10:37.680+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:10:37.686+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:37.685+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:10:37.735+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:10:37.801+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:37.800+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:10:37.839+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:37.838+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:10:37.893+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.236 seconds
+[2026-12-06T00:11:08.745+0000] {processor.py:186} INFO - Started process (PID=1647) to work on /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:11:08.752+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_10_controle_qualite.py for tasks to queue
+[2026-12-06T00:11:08.762+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:08.760+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:11:08.845+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_10_controle_qualite' retrieved from /opt/airflow/dags/avis_apps_10_controle_qualite.py
+[2026-12-06T00:11:08.948+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:08.946+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:11:09.101+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:09.100+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_10_controle_qualite to None, run_after=None
+[2026-12-06T00:11:09.229+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_10_controle_qualite.py took 0.522 seconds

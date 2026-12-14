@@ -1,0 +1,32 @@
+[2026-12-12T23:37:05.810+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-12T23:37:05.822+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: avis_apps_pipeline_global.run_01_ingestion_kafka manual__2026-12-12T23:37:00.986577+00:00 [queued]>
+[2026-12-12T23:37:05.829+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: avis_apps_pipeline_global.run_01_ingestion_kafka manual__2026-12-12T23:37:00.986577+00:00 [queued]>
+[2026-12-12T23:37:05.830+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2026-12-12T23:37:05.848+0000] {taskinstance.py:2890} INFO - Executing <Task(TriggerDagRunOperator): run_01_ingestion_kafka> on 2026-12-12 23:37:00.986577+00:00
+[2026-12-12T23:37:05.853+0000] {standard_task_runner.py:72} INFO - Started process 182 to run task
+[2026-12-12T23:37:05.858+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'avis_apps_pipeline_global', 'run_01_ingestion_kafka', 'manual__2026-12-12T23:37:00.986577+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/avis_apps_pipeline_global.py', '--cfg-path', '/tmp/tmpdv76ze27']
+[2026-12-12T23:37:05.861+0000] {standard_task_runner.py:105} INFO - Job 4: Subtask run_01_ingestion_kafka
+[2026-12-12T23:37:05.919+0000] {task_command.py:467} INFO - Running <TaskInstance: avis_apps_pipeline_global.run_01_ingestion_kafka manual__2026-12-12T23:37:00.986577+00:00 [running]> on host 8454a7dc11ab
+[2026-12-12T23:37:05.998+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='avis_application' AIRFLOW_CTX_DAG_ID='avis_apps_pipeline_global' AIRFLOW_CTX_TASK_ID='run_01_ingestion_kafka' AIRFLOW_CTX_EXECUTION_DATE='2026-12-12T23:37:00.986577+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-12T23:37:00.986577+00:00'
+[2026-12-12T23:37:06.002+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-12T23:37:06.083+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2026-12-12T23:37:06.097+0000] {taskinstance.py:289} INFO - Pausing task as DEFERRED. dag_id=avis_apps_pipeline_global, task_id=run_01_ingestion_kafka, run_id=manual__2026-12-12T23:37:00.986577+00:00, execution_date=20261212T233700, start_date=20261212T233705
+[2026-12-12T23:37:06.098+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-12T23:37:06.113+0000] {local_task_job_runner.py:260} INFO - Task exited with return code 100 (task deferral)
+[2026-12-12T23:37:06.115+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
+[2026-12-12T23:37:26.566+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-12T23:37:26.577+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: avis_apps_pipeline_global.run_01_ingestion_kafka manual__2026-12-12T23:37:00.986577+00:00 [queued]>
+[2026-12-12T23:37:26.585+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: avis_apps_pipeline_global.run_01_ingestion_kafka manual__2026-12-12T23:37:00.986577+00:00 [queued]>
+[2026-12-12T23:37:26.586+0000] {taskinstance.py:2865} INFO - Resuming after deferral
+[2026-12-12T23:37:26.604+0000] {taskinstance.py:2890} INFO - Executing <Task(TriggerDagRunOperator): run_01_ingestion_kafka> on 2026-12-12 23:37:00.986577+00:00
+[2026-12-12T23:37:26.609+0000] {standard_task_runner.py:72} INFO - Started process 210 to run task
+[2026-12-12T23:37:26.613+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'avis_apps_pipeline_global', 'run_01_ingestion_kafka', 'manual__2026-12-12T23:37:00.986577+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/avis_apps_pipeline_global.py', '--cfg-path', '/tmp/tmpj6wja5tz']
+[2026-12-12T23:37:26.616+0000] {standard_task_runner.py:105} INFO - Job 6: Subtask run_01_ingestion_kafka
+[2026-12-12T23:37:26.656+0000] {task_command.py:467} INFO - Running <TaskInstance: avis_apps_pipeline_global.run_01_ingestion_kafka manual__2026-12-12T23:37:00.986577+00:00 [running]> on host 8454a7dc11ab
+[2026-12-12T23:37:26.725+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-12T23:37:26.733+0000] {trigger_dagrun.py:295} INFO - avis_apps_01_ingestion_kafka finished with allowed state success
+[2026-12-12T23:37:26.753+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-12T23:37:26.754+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=avis_apps_pipeline_global, task_id=run_01_ingestion_kafka, run_id=manual__2026-12-12T23:37:00.986577+00:00, execution_date=20261212T233700, start_date=20261212T233705, end_date=20261212T233726
+[2026-12-12T23:37:26.868+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-12T23:37:26.898+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-12T23:37:26.904+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

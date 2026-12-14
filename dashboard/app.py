@@ -11,8 +11,7 @@ import streamlit as st
 # CONFIGURATION
 # ============================================================
 st.set_page_config(
-    page_title="Mobile Reviews | IL-12",
-    page_icon="📱",
+    page_title="Mobile Reviews",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
@@ -51,73 +50,178 @@ st.markdown("""
 :root {
   --wine:#761D3A; --wine2:#963B5A; --rose:#C66A8A;
   --paper:#FBF8F9; --ink:#38232C; --muted:#82747A;
-  --line:#EADDE2;
+  --line:#EADDE2; --shadow:0 10px 30px rgba(78,31,49,.07);
 }
-.stApp {background:var(--paper); color:var(--ink);}
+.stApp {
+  color:var(--ink);
+  background:
+    radial-gradient(1000px 480px at 95% -8%, #F6DCE5 0%, transparent 62%),
+    radial-gradient(900px 460px at -8% 6%, #EEE2F2 0%, transparent 58%),
+    var(--paper);
+}
 html, body, [class*="css"] {font-family:'DM Sans',sans-serif;}
-.block-container {max-width:1550px;padding-top:1.5rem;padding-bottom:3rem;}
+.block-container {
+  max-width:100%!important;padding-top:1.5rem;padding-bottom:3rem;
+  padding-left:2.5rem!important;padding-right:2.5rem!important;
+}
+[data-testid="stAppViewContainer"], [data-testid="stMain"], section.main {background:transparent!important;}
 header[data-testid="stHeader"] {background:transparent;}
 h1,h2,h3 {color:var(--ink)!important;letter-spacing:-.025em;}
-h2 {font-size:1.25rem!important;font-weight:800!important;}
+h2 {font-size:1.22rem!important;font-weight:800!important;}
 h3 {font-size:1.02rem!important;font-weight:700!important;}
 p,label,.stCaption {color:var(--muted);}
 hr {border-color:var(--line);margin:1.2rem 0;}
+
+/* ---------- Barres de défilement ---------- */
+* {scrollbar-width:thin;scrollbar-color:#C98BA4 transparent;}
+::-webkit-scrollbar {width:9px;height:9px;}
+::-webkit-scrollbar-track {background:transparent;}
+::-webkit-scrollbar-thumb {
+  background:linear-gradient(#D9A9BC,#B96584);border-radius:10px;
+  border:2px solid transparent;background-clip:content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background:linear-gradient(#C66A8A,#761D3A);background-clip:content-box;
+}
+
+/* ---------- Hero ---------- */
 .hero {
-  background:linear-gradient(115deg,#57142B 0%,#761D3A 48%,#B65D7C 100%);
-  color:white;border-radius:22px;padding:27px 31px;margin-bottom:19px;
-  box-shadow:0 12px 30px rgba(91,20,45,.16);
+  position:relative;overflow:hidden;color:white;border-radius:26px;
+  padding:30px 34px;margin-bottom:22px;
+  background:linear-gradient(120deg,#4B1024 0%,#761D3A 45%,#B65D7C 100%);
+  box-shadow:0 18px 40px rgba(91,20,45,.22);
 }
-.hero-title {font-size:1.8rem;font-weight:800;line-height:1.2;color:white;}
-.hero-sub {color:rgba(255,255,255,.82);margin-top:7px;font-size:.91rem;}
+.hero::before {
+  content:"";position:absolute;right:-70px;top:-90px;width:300px;height:300px;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 68%);
+}
+.hero::after {
+  content:"";position:absolute;right:140px;bottom:-130px;width:260px;height:260px;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,200,220,.20),transparent 70%);
+}
+.hero-row {position:relative;z-index:1;display:flex;align-items:center;gap:20px;}
+.hero-title {font-size:1.9rem;font-weight:800;line-height:1.2;color:white;letter-spacing:-.03em;}
+.hero-sub {color:rgba(255,255,255,.84);margin-top:7px;font-size:.93rem;}
 .hero-icon {
-  width:58px;height:58px;border-radius:17px;background:rgba(255,255,255,.15);
-  display:flex;align-items:center;justify-content:center;font-size:27px;
+  width:64px;height:64px;border-radius:19px;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;font-size:30px;
 }
-.eyebrow {text-transform:uppercase;letter-spacing:.13em;font-size:.7rem;
-  font-weight:800;color:#F2C9D7;margin-bottom:7px;}
+.eyebrow {text-transform:uppercase;letter-spacing:.14em;font-size:.7rem;
+  font-weight:800;color:#F7D3DF;margin-bottom:7px;}
+.badge {
+  display:inline-block;padding:4px 12px;margin:12px 7px 0 0;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);
+  font-size:.72rem;font-weight:700;color:white;
+}
+
+/* ---------- Cartes KPI ---------- */
+.kpi {
+  position:relative;overflow:hidden;background:white;border:1px solid var(--line);
+  border-radius:20px;padding:18px 20px 16px 24px;box-shadow:var(--shadow);
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.kpi:hover {transform:translateY(-4px);box-shadow:0 18px 38px rgba(78,31,49,.13);}
+.kpi::before {content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--accent);}
+.kpi-top {display:flex;justify-content:space-between;align-items:center;}
+.kpi-label {font-size:.76rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;}
+.kpi-icon {
+  width:38px;height:38px;border-radius:12px;display:flex;align-items:center;
+  justify-content:center;background:var(--accent-soft);font-size:18px;
+}
+.kpi-value {font-size:2rem;font-weight:800;color:var(--ink);letter-spacing:-.035em;margin-top:8px;line-height:1.1;}
+.kpi-sub {font-size:.8rem;color:var(--muted);margin-top:4px;}
+.kpi-bar {height:6px;background:#F2E8EC;border-radius:6px;margin-top:13px;overflow:hidden;}
+.kpi-bar > span {display:block;height:100%;background:var(--accent);border-radius:6px;}
+
+/* ---------- Panneaux ---------- */
+.panel {
+  background:white;border:1px solid var(--line);border-radius:20px;
+  padding:18px 22px;margin-top:16px;box-shadow:var(--shadow);
+}
+.panel-title {font-size:.76rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;}
+.sbar {display:flex;height:16px;border-radius:999px;overflow:hidden;background:#F2E8EC;}
+.sbar span {display:block;height:100%;}
+.legend {display:flex;gap:22px;flex-wrap:wrap;margin-top:12px;font-size:.84rem;color:var(--ink);font-weight:600;}
+.legend i {display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;}
+
+/* ---------- Métriques Streamlit ---------- */
 div[data-testid="stMetric"] {
-  background:white;border:1px solid var(--line);border-radius:17px;
-  padding:17px 19px;box-shadow:0 5px 18px rgba(78,31,49,.045);
+  background:white;border:1px solid var(--line);border-radius:18px;
+  padding:17px 19px;box-shadow:var(--shadow);transition:.25s;
 }
+div[data-testid="stMetric"]:hover {transform:translateY(-3px);box-shadow:0 16px 34px rgba(78,31,49,.12);}
 div[data-testid="stMetric"] label {color:var(--muted)!important;font-size:.8rem;}
-div[data-testid="stMetric"] [data-testid="stMetricValue"] {
-  color:var(--wine)!important;font-weight:800;
-}
+div[data-testid="stMetric"] [data-testid="stMetricValue"] {color:var(--wine)!important;font-weight:800;}
+
+/* ---------- Conteneurs et expanders ---------- */
 div[data-testid="stVerticalBlockBorderWrapper"] {
-  border-color:var(--line)!important;border-radius:16px!important;background:white;
+  border-color:var(--line)!important;border-radius:18px!important;background:white;
 }
+div[data-testid="stExpander"] {
+  border:1px solid var(--line)!important;border-radius:14px!important;background:#FFFCFD;
+}
+div[data-testid="stExpander"] summary {font-weight:700;color:var(--ink);}
+
+/* ---------- Onglets ---------- */
 .stTabs [data-baseweb="tab-list"] {
-  gap:7px;background:#F0E5E9;padding:7px;border-radius:15px;
+  gap:6px;background:white;padding:7px;border-radius:18px;border:1px solid var(--line);
+  box-shadow:var(--shadow);
 }
 .stTabs [data-baseweb="tab"] {
-  border-radius:10px;padding:10px 17px;color:#6D5360;font-weight:700;
+  border-radius:12px;padding:10px 18px;color:#6D5360;font-weight:700;transition:.2s;
 }
-.stTabs [aria-selected="true"] {background:var(--wine)!important;color:white!important;}
+.stTabs [data-baseweb="tab"]:hover {background:#F8E8EE;color:var(--wine);}
+.stTabs [aria-selected="true"] {
+  background:linear-gradient(120deg,#761D3A,#A9456A)!important;color:white!important;
+  box-shadow:0 6px 16px rgba(118,29,58,.28);
+}
+.stTabs [data-baseweb="tab"] p {color:inherit!important;margin:0;font-weight:700;}
+.stTabs [aria-selected="true"], .stTabs [aria-selected="true"] p,
+.stTabs [aria-selected="true"] span, .stTabs [aria-selected="true"] div {color:#FFFFFF!important;}
+.stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] {display:none;}
+
+/* ---------- Boutons et champs ---------- */
 .stButton button,.stDownloadButton button {
-  border-radius:10px;border:1px solid #E4CBD4;color:var(--wine);
+  border-radius:12px;border:1px solid #E4CBD4;color:var(--wine);
   background:white;font-weight:700;transition:.2s;
 }
 .stButton button:hover,.stDownloadButton button:hover {
-  border-color:var(--wine);color:var(--wine);background:#FFF8FA;
+  border-color:transparent;color:white;
+  background:linear-gradient(120deg,#761D3A,#A9456A);
+  box-shadow:0 8px 18px rgba(118,29,58,.25);transform:translateY(-1px);
 }
+div[data-baseweb="input"], div[data-baseweb="select"] > div {border-radius:12px!important;}
 .stCheckbox label {color:#49343D!important;font-weight:500;}
-div[data-testid="stDataFrame"] {border:1px solid var(--line);border-radius:12px;}
-.section-head {display:flex;align-items:center;gap:10px;margin:.3rem 0 .25rem;}
-.section-head span {font-size:1.25rem;}
+div[data-testid="stDataFrame"] {border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+
+/* ---------- Sections et cartes ---------- */
+.section-head {display:flex;align-items:center;gap:10px;margin:.4rem 0 .25rem;}
+.section-head span {
+  width:34px;height:34px;border-radius:11px;background:#F8E8EE;
+  display:flex;align-items:center;justify-content:center;font-size:1.05rem;
+}
+.section-head::after {content:"";flex:1;height:1px;background:linear-gradient(90deg,#E6D2DA,transparent);}
 .section-desc {font-size:.87rem;color:var(--muted);margin:0 0 1rem 0;}
 .info-card {
-  background:white;border:1px solid var(--line);border-radius:15px;
-  padding:15px 17px;height:100%;
+  background:white;border:1px solid var(--line);border-radius:18px;
+  padding:16px 18px;height:100%;box-shadow:var(--shadow);transition:.25s;
 }
-.info-label {font-size:.75rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em;}
-.info-value {font-size:1.1rem;color:var(--wine);font-weight:800;margin-top:5px;}
+.info-card:hover {transform:translateY(-3px);box-shadow:0 16px 32px rgba(78,31,49,.11);}
+.info-label {font-size:.74rem;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.07em;}
+.info-value {font-size:1.12rem;color:var(--wine);font-weight:800;margin-top:5px;}
 .soft-note {background:#F8E8EE;border-left:4px solid #963B5A;padding:12px 15px;
   border-radius:8px;color:#654452;font-size:.88rem;}
 .selected-app {
-  display:inline-block;background:#F8E8EE;color:#761D3A;border:1px solid #EAD0DA;
-  padding:5px 10px;border-radius:999px;margin:3px;font-size:.78rem;font-weight:700;
+  display:inline-block;color:#761D3A;border:1px solid #E7C9D5;
+  background:linear-gradient(135deg,#FFF3F7,#F8E8EE);
+  padding:5px 12px;border-radius:999px;margin:3px;font-size:.78rem;font-weight:700;
 }
 .small-muted {color:var(--muted);font-size:.8rem;}
+.footer {
+  text-align:center;margin-top:30px;padding:18px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:.8rem;line-height:1.7;
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -181,6 +285,20 @@ def section(title, description=None, icon=""):
         st.markdown(f'<div class="section-desc">{description}</div>', unsafe_allow_html=True)
 
 
+def kpi_card(icon, label, value, sub="", accent="#761D3A", pct=None):
+    bar = ""
+    if pct is not None:
+        width = max(0.0, min(100.0, float(pct)))
+        bar = f'<div class="kpi-bar"><span style="width:{width:.1f}%"></span></div>'
+    return (
+        f'<div class="kpi" style="--accent:{accent};--accent-soft:{accent}1F">'
+        f'<div class="kpi-top"><div class="kpi-label">{html.escape(label)}</div>'
+        f'<div class="kpi-icon">{icon}</div></div>'
+        f'<div class="kpi-value">{value}</div>'
+        f'<div class="kpi-sub">{html.escape(sub)}</div>{bar}</div>'
+    )
+
+
 def style_fig(fig, height=360, show_legend=True):
     fig.update_layout(
         height=height,
@@ -193,6 +311,8 @@ def style_fig(fig, height=360, show_legend=True):
             xanchor="left", x=0, font=dict(size=11)
         ) if show_legend else dict(visible=False),
         hoverlabel=dict(bgcolor="white", bordercolor=C["line"], font_color=C["ink"]),
+        colorway=[C["wine"], C["rose"], C["blue"], C["green"], C["orange"], C["purple"]],
+        bargap=0.22,
     )
     fig.update_xaxes(showline=False, zeroline=False, gridcolor="#F0E7EA")
     fig.update_yaxes(showline=False, zeroline=False, gridcolor="#F0E7EA")
@@ -216,7 +336,6 @@ summary = clean_hudi_columns(load_table("app_summary"))
 by_sentiment = clean_hudi_columns(load_table("sentiment_by_app"))
 global_sentiment = clean_hudi_columns(load_table("sentiment_global"))
 classification = clean_hudi_columns(load_table("classification"))
-topics = clean_hudi_columns(load_table("lda_topics"))
 
 if summary.empty and by_sentiment.empty:
     st.markdown("""
@@ -245,12 +364,13 @@ if "sentiment_label" in by_sentiment.columns:
 # ============================================================
 st.markdown("""
 <div class="hero">
-  <div style="display:flex;align-items:center;gap:18px">
+  <div class="hero-row">
     <div class="hero-icon">📱</div>
-    <div>
+    <div style="flex:1">
       <div class="eyebrow">Plateforme décisionnelle · Projet IL-12</div>
       <div class="hero-title">Analyse des avis sur les applications mobiles</div>
-      <div class="hero-sub">Comprendre les sentiments, comparer les applications et évaluer les modèles IA</div>
+      <div class="hero-sub">Comprendre les sentiments, comparer les applications et évaluer le modèle de classification</div>
+      <div><span class="badge">Kafka</span><span class="badge">Spark</span><span class="badge">Apache Hudi</span><span class="badge">MLlib</span><span class="badge">Airflow</span></div>
     </div>
   </div>
 </div>
@@ -311,30 +431,33 @@ with st.container(border=True):
     # La liste des applications cochées est repliable et toujours affichée en premier.
     with st.expander(f"⭐ Applications sélectionnées ({len(st.session_state.selected_apps)})", expanded=False):
         if st.session_state.selected_apps:
-            st.caption("Décoche une application pour la retirer de l'analyse.")
-            selected_cols = st.columns(3)
-            for i, app in enumerate(selected_first):
-                with selected_cols[i % 3]:
-                    key = f"app_check_{app}"
-                    checked = st.checkbox(app, value=True, key=key)
-                    if checked:
-                        st.session_state.selected_apps.add(app)
-                    else:
-                        st.session_state.selected_apps.discard(app)
-                        st.rerun()
+            st.caption("Décoche une application pour la retirer de l'analyse. Fais défiler la liste si elle est longue.")
+            with st.container(height=260, border=False):
+                selected_cols = st.columns(3)
+                for i, app in enumerate(selected_first):
+                    with selected_cols[i % 3]:
+                        key = f"app_check_{app}"
+                        checked = st.checkbox(app, value=True, key=key)
+                        if checked:
+                            st.session_state.selected_apps.add(app)
+                        else:
+                            st.session_state.selected_apps.discard(app)
+                            st.rerun()
         else:
             st.info("Aucune application sélectionnée.")
 
     with st.expander(f"＋ Autres applications ({len(others)})", expanded=bool(search_app)):
         if others:
-            other_cols = st.columns(3)
-            for i, app in enumerate(others):
-                with other_cols[i % 3]:
-                    key = f"app_check_{app}"
-                    checked = st.checkbox(app, value=False, key=key)
-                    if checked:
-                        st.session_state.selected_apps.add(app)
-                        st.rerun()
+            st.caption("Coche une application pour l'ajouter. Fais défiler la liste pour voir toutes les applications.")
+            with st.container(height=320, border=True):
+                other_cols = st.columns(3)
+                for i, app in enumerate(others):
+                    with other_cols[i % 3]:
+                        key = f"app_check_{app}"
+                        checked = st.checkbox(app, value=False, key=key)
+                        if checked:
+                            st.session_state.selected_apps.add(app)
+                            st.rerun()
         else:
             st.caption("Aucune autre application ne correspond à la recherche.")
 
@@ -384,11 +507,10 @@ apps_count = filtered_summary["app_name"].nunique() if "app_name" in filtered_su
 # ============================================================
 # TABS - DECISION DASHBOARD
 # ============================================================
-tab_overview, tab_compare, tab_mllib, tab_lda, tab_data = st.tabs([
+tab_overview, tab_compare, tab_mllib, tab_data = st.tabs([
     "📊  Vue d'ensemble",
     "📱  Comparaison des applications",
     "🧠  Intelligence artificielle",
-    "💡  Thèmes & sujets",
     "🗂️  Explorer les données",
 ])
 
@@ -398,10 +520,24 @@ tab_overview, tab_compare, tab_mllib, tab_lda, tab_data = st.tabs([
 with tab_overview:
     section("Indicateurs clés", "Synthèse du corpus pour les applications actuellement sélectionnées.", "📌")
     k1, k2, k3, k4 = st.columns(4)
-    k1.metric("Avis analysés", number(reviews))
-    k2.metric("Applications", number(apps_count))
-    k3.metric("Avis positifs", f"{number(positive_pct, 1)} %", delta=f"{number(positive)} avis")
-    k4.metric("Avis négatifs", f"{number(negative_pct, 1)} %", delta=f"{number(negative)} avis", delta_color="inverse")
+    k1.markdown(kpi_card("💬", "Avis analysés", number(reviews), "Corpus sélectionné", C["purple"]), unsafe_allow_html=True)
+    k2.markdown(kpi_card("📱", "Applications", number(apps_count), "Dans la sélection", C["blue"]), unsafe_allow_html=True)
+    k3.markdown(kpi_card("👍", "Avis positifs", f"{number(positive_pct, 1)} %", f"{number(positive)} avis", C["green"], positive_pct), unsafe_allow_html=True)
+    k4.markdown(kpi_card("👎", "Avis négatifs", f"{number(negative_pct, 1)} %", f"{number(negative)} avis", C["wine"], negative_pct), unsafe_allow_html=True)
+
+    st.markdown(
+        '<div class="panel"><div class="panel-title">Équilibre global des sentiments</div>'
+        '<div class="sbar">'
+        f'<span style="width:{positive_pct:.2f}%;background:{C["green"]}"></span>'
+        f'<span style="width:{neutral_pct:.2f}%;background:{C["orange"]}"></span>'
+        f'<span style="width:{negative_pct:.2f}%;background:{C["wine"]}"></span>'
+        '</div><div class="legend">'
+        f'<span><i style="background:{C["green"]}"></i>Positif {number(positive_pct, 1)} %</span>'
+        f'<span><i style="background:{C["orange"]}"></i>Neutre {number(neutral_pct, 1)} %</span>'
+        f'<span><i style="background:{C["wine"]}"></i>Négatif {number(negative_pct, 1)} %</span>'
+        '</div></div>',
+        unsafe_allow_html=True,
+    )
 
     st.divider()
     left, right = st.columns([1, 1.35], gap="large")
@@ -606,52 +742,7 @@ with tab_mllib:
         st.info("Résultats de classification non disponibles. Vérifie le fichier dashboard/data/classification/.")
 
 # ------------------------------------------------------------
-# TAB 4 - LDA TOPICS
-# ------------------------------------------------------------
-with tab_lda:
-    section("Découverte des thèmes avec LDA", "Les thèmes regroupent statistiquement les mots qui apparaissent fréquemment ensemble dans les avis.", "💡")
-    if not topics.empty and {"topic_id", "term", "weight"}.issubset(topics.columns):
-        lda = topics.copy()
-        lda["weight"] = pd.to_numeric(lda["weight"], errors="coerce")
-        lda["term"] = lda["term"].astype(str)
-        lda = lda.dropna(subset=["topic_id", "term", "weight"])
-        topic_ids = sorted(lda["topic_id"].unique(), key=lambda x: str(x))
-        cols = st.columns(3)
-
-        for idx, topic_id in enumerate(topic_ids):
-            group = lda[lda["topic_id"] == topic_id].sort_values("weight", ascending=False).head(10)
-            with cols[idx % 3]:
-                words = group["term"].tolist()
-                weights = group["weight"].tolist()
-                st.markdown(f"""
-                <div class="info-card">
-                  <div class="info-label">Thème {html.escape(str(topic_id))}</div>
-                  <div class="info-value" style="font-size:.95rem;line-height:1.7">
-                    {html.escape(" · ".join(words[:5]))}
-                  </div>
-                  <p style="margin-top:8px">Principaux termes identifiés par le modèle.</p>
-                </div>
-                """, unsafe_allow_html=True)
-                fig = go.Figure(go.Bar(
-                    x=weights[::-1], y=words[::-1], orientation="h",
-                    marker=dict(color=weights[::-1], colorscale=[[0, "#E7A9BE"], [1, "#761D3A"]]),
-                    hovertemplate="%{y}<br>Poids : %{x:.5f}<extra></extra>",
-                ))
-                fig.update_layout(xaxis_title="Poids du terme", yaxis_title="")
-                st.plotly_chart(style_fig(fig, 330, False), use_container_width=True)
-
-        with st.expander("Comparer les mots dominants de tous les thèmes"):
-            overview = (
-                lda.sort_values(["topic_id", "weight"], ascending=[True, False])
-                .groupby("topic_id").head(10).copy()
-            )
-            overview["weight"] = overview["weight"].round(5)
-            st.dataframe(overview, use_container_width=True, hide_index=True)
-    else:
-        st.info("Résultats LDA non disponibles. Vérifie le fichier dashboard/data/lda_topics/.")
-
-# ------------------------------------------------------------
-# TAB 5 - DATA EXPLORER
+# TAB 4 - DATA EXPLORER
 # ------------------------------------------------------------
 with tab_data:
     section("Explorer les données analytiques", "Consulter les tables exportées et télécharger les résultats au format CSV.", "🗂️")
@@ -660,7 +751,12 @@ with tab_data:
         "Sentiment par application": filtered_sentiment,
         "Sentiment global": global_sentiment,
         "Classification MLlib": classification,
-        "Thèmes LDA": topics,
+    }
+    file_names = {
+        "Synthèse par application": "app_summary",
+        "Sentiment par application": "sentiment_by_app",
+        "Sentiment global": "sentiment_global",
+        "Classification MLlib": "classification",
     }
     table_choice = st.selectbox("Table à consulter", list(tables.keys()))
     table_df = tables[table_choice]
@@ -669,13 +765,6 @@ with tab_data:
     else:
         st.caption(f"{number(len(table_df))} lignes · {number(len(table_df.columns))} colonnes")
         st.dataframe(table_df, use_container_width=True, hide_index=True)
-        file_names = {
-            "Synthèse par application": "app_summary",
-            "Sentiment par application": "sentiment_by_app",
-            "Sentiment global": "sentiment_global",
-            "Classification MLlib": "classification",
-            "Thèmes LDA": "lda_topics",
-        }
         st.download_button(
             "⬇️ Télécharger cette table en CSV",
             data=table_df.to_csv(index=False).encode("utf-8-sig"),
@@ -687,9 +776,8 @@ with tab_data:
 # FOOTER
 # ============================================================
 st.markdown("""
-<hr>
-<p class="small-muted" style="text-align:center;margin-top:18px">
+<div class="footer">
 Source analytique : tables Gold Hudi dans MinIO · Exports CSV alimentés par Airflow
 <br>Projet Big Data IL-12 · Kafka · Spark · Apache Hudi · MLlib
-</p>
+</div>
 """, unsafe_allow_html=True)

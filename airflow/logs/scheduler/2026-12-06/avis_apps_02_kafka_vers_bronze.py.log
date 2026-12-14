@@ -26,3 +26,129 @@
 [2026-12-06T00:02:03.375+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:03.374+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2026-12-06T00:02:03.455+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:03.454+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
 [2026-12-06T00:02:03.572+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.459 seconds
+[2026-12-06T00:02:34.645+0000] {processor.py:186} INFO - Started process (PID=1450) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:02:34.650+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:02:34.656+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:34.655+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:02:34.711+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:02:34.784+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:34.783+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:02:34.822+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:34.821+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:02:34.870+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.250 seconds
+[2026-12-06T00:03:05.713+0000] {processor.py:186} INFO - Started process (PID=1462) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:03:05.720+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:03:05.727+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:05.726+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:03:05.793+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:03:05.885+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:05.884+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:03:05.946+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:05.946+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:03:06.034+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.373 seconds
+[2026-12-06T00:03:37.258+0000] {processor.py:186} INFO - Started process (PID=1474) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:03:37.265+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:03:37.277+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:37.274+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:03:37.369+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:03:37.482+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:37.481+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:03:37.568+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:37.567+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:03:37.754+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.526 seconds
+[2026-12-06T00:04:08.110+0000] {processor.py:186} INFO - Started process (PID=1486) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:04:08.114+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:04:08.119+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:08.118+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:04:08.159+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:04:08.206+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:08.205+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:04:08.242+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:08.242+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:04:08.301+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.206 seconds
+[2026-12-06T00:04:39.053+0000] {processor.py:186} INFO - Started process (PID=1498) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:04:39.059+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:04:39.069+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:39.067+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:04:39.129+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:04:39.176+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:39.175+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:04:39.210+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:39.209+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:04:39.270+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.245 seconds
+[2026-12-06T00:05:10.159+0000] {processor.py:186} INFO - Started process (PID=1510) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:05:10.162+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:05:10.167+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:10.166+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:05:10.204+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:05:10.257+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:10.256+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:05:10.303+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:10.302+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:05:10.404+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.265 seconds
+[2026-12-06T00:05:40.701+0000] {processor.py:186} INFO - Started process (PID=1522) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:05:40.711+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:05:40.721+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:40.719+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:05:40.816+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:05:40.937+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:40.936+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:05:41.017+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:41.016+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:05:41.191+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.528 seconds
+[2026-12-06T00:06:11.510+0000] {processor.py:186} INFO - Started process (PID=1534) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:06:11.519+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:06:11.531+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:11.529+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:06:11.622+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:06:11.742+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:11.740+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:06:11.845+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:11.844+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:06:12.010+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.536 seconds
+[2026-12-06T00:06:42.227+0000] {processor.py:186} INFO - Started process (PID=1546) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:06:42.231+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:06:42.235+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:42.235+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:06:42.272+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:06:42.318+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:42.317+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:06:42.360+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:42.360+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:06:42.416+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.200 seconds
+[2026-12-06T00:07:13.320+0000] {processor.py:186} INFO - Started process (PID=1558) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:07:13.323+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:07:13.327+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:13.326+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:07:13.362+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:07:13.419+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:13.419+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:07:13.452+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:13.451+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:07:13.499+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.192 seconds
+[2026-12-06T00:07:44.709+0000] {processor.py:186} INFO - Started process (PID=1570) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:07:44.713+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:07:44.719+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:44.717+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:07:44.773+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:07:44.860+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:44.859+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:07:44.940+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:44.939+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:07:44.990+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.302 seconds
+[2026-12-06T00:08:15.644+0000] {processor.py:186} INFO - Started process (PID=1582) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:08:15.649+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:08:15.655+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:15.654+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:08:15.709+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:08:15.774+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:15.773+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:08:15.820+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:15.820+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:08:15.886+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.262 seconds
+[2026-12-06T00:08:46.783+0000] {processor.py:186} INFO - Started process (PID=1594) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:08:46.792+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:08:46.807+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:46.805+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:08:46.911+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:08:46.977+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:46.977+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:08:47.025+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:47.025+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:08:47.103+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.359 seconds
+[2026-12-06T00:09:17.869+0000] {processor.py:186} INFO - Started process (PID=1606) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:09:17.874+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:09:17.880+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:17.879+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:09:17.920+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:09:17.979+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:17.978+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:09:18.022+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:18.021+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:09:18.079+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.233 seconds
+[2026-12-06T00:09:49.040+0000] {processor.py:186} INFO - Started process (PID=1618) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:09:49.045+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:09:49.051+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:49.050+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:09:49.087+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:09:49.165+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:49.165+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:09:49.279+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:49.278+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:09:49.384+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.374 seconds
+[2026-12-06T00:10:20.547+0000] {processor.py:186} INFO - Started process (PID=1630) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:10:20.551+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:10:20.557+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:20.555+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:10:20.600+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:10:20.658+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:20.657+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:10:20.708+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:20.706+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:10:20.766+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.238 seconds
+[2026-12-06T00:10:51.445+0000] {processor.py:186} INFO - Started process (PID=1642) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:10:51.449+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:10:51.458+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:51.457+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:10:51.508+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:10:51.571+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:51.570+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:10:51.610+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:51.610+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:10:51.666+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.294 seconds
+[2026-12-06T00:11:22.363+0000] {processor.py:186} INFO - Started process (PID=1654) to work on /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:11:22.376+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py for tasks to queue
+[2026-12-06T00:11:22.396+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:22.390+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:11:22.472+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_02_kafka_vers_bronze' retrieved from /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py
+[2026-12-06T00:11:22.565+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:22.565+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:11:22.610+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:22.610+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_02_kafka_vers_bronze to None, run_after=None
+[2026-12-06T00:11:22.671+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_02_kafka_vers_bronze.py took 0.356 seconds

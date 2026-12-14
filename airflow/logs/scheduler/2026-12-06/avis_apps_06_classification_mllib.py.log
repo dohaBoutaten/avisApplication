@@ -26,3 +26,129 @@
 [2026-12-06T00:01:57.528+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:57.527+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2026-12-06T00:01:57.567+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:01:57.566+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
 [2026-12-06T00:01:57.630+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.235 seconds
+[2026-12-06T00:02:29.654+0000] {processor.py:186} INFO - Started process (PID=1449) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:02:29.669+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:02:29.687+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:29.686+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:02:29.805+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:02:29.962+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:29.961+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:02:30.074+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:02:30.073+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:02:30.161+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.543 seconds
+[2026-12-06T00:03:01.265+0000] {processor.py:186} INFO - Started process (PID=1461) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:03:01.270+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:03:01.282+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:01.281+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:03:01.329+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:03:01.404+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:01.403+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:03:01.446+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:01.446+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:03:01.504+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.257 seconds
+[2026-12-06T00:03:32.566+0000] {processor.py:186} INFO - Started process (PID=1473) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:03:32.570+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:03:32.577+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:32.575+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:03:32.628+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:03:32.688+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:32.687+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:03:32.771+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:03:32.770+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:03:32.864+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.316 seconds
+[2026-12-06T00:04:03.675+0000] {processor.py:186} INFO - Started process (PID=1485) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:04:03.678+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:04:03.682+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:03.681+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:04:03.713+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:04:03.756+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:03.755+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:04:03.798+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:03.797+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:04:03.885+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.224 seconds
+[2026-12-06T00:04:34.450+0000] {processor.py:186} INFO - Started process (PID=1497) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:04:34.455+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:04:34.464+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:34.463+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:04:34.561+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:04:34.667+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:34.666+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:04:34.760+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:04:34.759+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:04:34.851+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.421 seconds
+[2026-12-06T00:05:05.735+0000] {processor.py:186} INFO - Started process (PID=1509) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:05:05.743+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:05:05.754+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:05.752+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:05:05.808+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:05:05.879+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:05.878+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:05:05.927+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:05.927+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:05:06.001+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.300 seconds
+[2026-12-06T00:05:37.199+0000] {processor.py:186} INFO - Started process (PID=1521) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:05:37.203+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:05:37.207+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:37.206+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:05:37.246+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:05:37.297+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:37.296+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:05:37.337+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:05:37.337+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:05:37.400+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.218 seconds
+[2026-12-06T00:06:07.854+0000] {processor.py:186} INFO - Started process (PID=1533) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:06:07.868+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:06:07.881+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:07.877+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:06:07.943+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:06:08.018+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:08.017+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:06:08.053+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:08.052+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:06:08.172+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.365 seconds
+[2026-12-06T00:06:38.907+0000] {processor.py:186} INFO - Started process (PID=1545) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:06:38.916+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:06:38.928+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:38.927+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:06:38.991+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:06:39.085+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:39.085+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:06:39.178+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:06:39.177+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:06:39.238+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.360 seconds
+[2026-12-06T00:07:10.544+0000] {processor.py:186} INFO - Started process (PID=1557) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:07:10.555+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:07:10.564+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:10.563+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:07:10.646+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:07:10.726+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:10.725+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:07:10.802+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:10.801+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:07:10.895+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.388 seconds
+[2026-12-06T00:07:41.660+0000] {processor.py:186} INFO - Started process (PID=1569) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:07:41.663+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:07:41.670+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:41.669+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:07:41.709+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:07:41.772+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:41.771+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:07:41.830+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:07:41.830+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:07:41.900+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.257 seconds
+[2026-12-06T00:08:12.221+0000] {processor.py:186} INFO - Started process (PID=1581) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:08:12.225+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:08:12.229+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:12.228+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:08:12.266+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:08:12.317+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:12.317+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:08:12.356+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:12.356+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:08:12.414+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.207 seconds
+[2026-12-06T00:08:42.801+0000] {processor.py:186} INFO - Started process (PID=1593) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:08:42.805+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:08:42.811+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:42.809+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:08:42.851+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:08:42.911+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:42.910+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:08:42.949+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:08:42.948+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:08:43.000+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.219 seconds
+[2026-12-06T00:09:14.204+0000] {processor.py:186} INFO - Started process (PID=1605) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:09:14.210+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:09:14.217+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:14.216+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:09:14.281+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:09:14.364+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:14.363+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:09:14.436+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:14.435+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:09:14.570+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.392 seconds
+[2026-12-06T00:09:45.493+0000] {processor.py:186} INFO - Started process (PID=1617) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:09:45.498+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:09:45.504+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:45.503+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:09:45.548+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:09:45.617+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:45.616+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:09:45.669+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:09:45.668+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:09:45.738+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.269 seconds
+[2026-12-06T00:10:16.227+0000] {processor.py:186} INFO - Started process (PID=1629) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:10:16.234+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:10:16.242+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:16.241+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:10:16.287+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:10:16.384+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:16.383+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:10:16.459+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:16.458+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:10:16.575+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.369 seconds
+[2026-12-06T00:10:47.310+0000] {processor.py:186} INFO - Started process (PID=1641) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:10:47.315+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:10:47.320+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:47.319+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:10:47.356+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:10:47.411+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:47.411+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:10:47.455+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:10:47.455+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:10:47.538+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.247 seconds
+[2026-12-06T00:11:19.506+0000] {processor.py:186} INFO - Started process (PID=1653) to work on /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:11:19.509+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/avis_apps_06_classification_mllib.py for tasks to queue
+[2026-12-06T00:11:19.516+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:19.514+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:11:19.565+0000] {processor.py:925} INFO - DAG(s) 'avis_apps_06_classification_mllib' retrieved from /opt/airflow/dags/avis_apps_06_classification_mllib.py
+[2026-12-06T00:11:19.685+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:19.685+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-06T00:11:19.725+0000] {logging_mixin.py:190} INFO - [2026-12-06T00:11:19.724+0000] {dag.py:4180} INFO - Setting next_dagrun for avis_apps_06_classification_mllib to None, run_after=None
+[2026-12-06T00:11:19.788+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/avis_apps_06_classification_mllib.py took 0.315 seconds
